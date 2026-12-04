@@ -1,6 +1,6 @@
-# Tags Read (2026-11-19)
+# Tags Read (2026-12-04)
 
-72 series matched on RanobeDB, 684h 1m read in total. A series counts toward every tag it has, so the hours overlap between tags. Each tag links to RanobeDB's list of series with it.
+72 series matched on RanobeDB, 701h 32m read in total. A series counts toward every tag it has, so the hours overlap between tags. Each tag links to RanobeDB's list of series with it.
 
 Not on RanobeDB, left out: Deep Work, KOReader Quickstart Guide.
 
@@ -13,14 +13,14 @@ Not on RanobeDB, left out: Deep Work, KOReader Quickstart Guide.
 
 ## Genres
 
-- [fantasy](https://ranobedb.org/series?tagsInclude=7) - 58 series, 552h 9m
-- [comedy](https://ranobedb.org/series?tagsInclude=4) - 36 series, 332h 31m
-- [adventure](https://ranobedb.org/series?tagsInclude=2) - 32 series, 374h 57m
-- [action](https://ranobedb.org/series?tagsInclude=1) - 17 series, 176h 49m
-- [slice of life](https://ranobedb.org/series?tagsInclude=13) - 12 series, 132h 22m
-- [romance](https://ranobedb.org/series?tagsInclude=11) - 10 series, 99h 9m
+- [fantasy](https://ranobedb.org/series?tagsInclude=7) - 58 series, 562h 55m
+- [comedy](https://ranobedb.org/series?tagsInclude=4) - 36 series, 338h 23m
+- [adventure](https://ranobedb.org/series?tagsInclude=2) - 32 series, 382h 25m
+- [action](https://ranobedb.org/series?tagsInclude=1) - 17 series, 181h 2m
+- [slice of life](https://ranobedb.org/series?tagsInclude=13) - 12 series, 134h 24m
+- [romance](https://ranobedb.org/series?tagsInclude=11) - 10 series, 101h 12m
 - [sci-fi](https://ranobedb.org/series?tagsInclude=12) - 4 series, 47h 23m
-- [supernatural](https://ranobedb.org/series?tagsInclude=14) - 3 series, 22h 35m
+- [supernatural](https://ranobedb.org/series?tagsInclude=14) - 3 series, 24h 20m
 - [drama](https://ranobedb.org/series?tagsInclude=5) - 3 series, 8h 45m
 - [ecchi](https://ranobedb.org/series?tagsInclude=6) - 2 series, 21h 25m
 - [girls love](https://ranobedb.org/series?tagsInclude=8) - 2 series, 7h 31m
@@ -29,46 +29,46 @@ Not on RanobeDB, left out: Deep Work, KOReader Quickstart Guide.
 
 ## Tags
 
-- [manga tie-in](https://ranobedb.org/series?tagsInclude=145) - 71 series, 682h 53m
-- [isekai](https://ranobedb.org/series?tagsInclude=73) - 38 series, 382h 4m
-- [anime tie-in](https://ranobedb.org/series?tagsInclude=26) - 31 series, 238h 48m
-- [male protagonist](https://ranobedb.org/series?tagsInclude=82) - 30 series, 321h 0m
-- [magic](https://ranobedb.org/series?tagsInclude=78) - 28 series, 283h 5m
-- [female protagonist](https://ranobedb.org/series?tagsInclude=54) - 25 series, 182h 49m
-- [reincarnation](https://ranobedb.org/series?tagsInclude=112) - 24 series, 282h 33m
-- [op protagonist](https://ranobedb.org/series?tagsInclude=99) - 17 series, 147h 28m
-- [harem](https://ranobedb.org/series?tagsInclude=65) - 10 series, 107h 18m
-- [game elements](https://ranobedb.org/series?tagsInclude=60) - 9 series, 122h 12m
-- [nobility](https://ranobedb.org/series?tagsInclude=96) - 7 series, 71h 58m
+- [manga tie-in](https://ranobedb.org/series?tagsInclude=145) - 71 series, 700h 25m
+- [isekai](https://ranobedb.org/series?tagsInclude=73) - 38 series, 389h 50m
+- [anime tie-in](https://ranobedb.org/series?tagsInclude=26) - 31 series, 245h 3m
+- [male protagonist](https://ranobedb.org/series?tagsInclude=82) - 30 series, 325h 7m
+- [magic](https://ranobedb.org/series?tagsInclude=78) - 28 series, 292h 1m
+- [female protagonist](https://ranobedb.org/series?tagsInclude=54) - 25 series, 185h 17m
+- [reincarnation](https://ranobedb.org/series?tagsInclude=112) - 24 series, 286h 12m
+- [op protagonist](https://ranobedb.org/series?tagsInclude=99) - 17 series, 148h 33m
+- [harem](https://ranobedb.org/series?tagsInclude=65) - 10 series, 108h 40m
+- [game elements](https://ranobedb.org/series?tagsInclude=60) - 9 series, 127h 12m
+- [nobility](https://ranobedb.org/series?tagsInclude=96) - 7 series, 73h 2m
 - [video game](https://ranobedb.org/series?tagsInclude=134) - 6 series, 118h 27m
 - [monsters](https://ranobedb.org/series?tagsInclude=94) - 6 series, 81h 50m
 - [adult protagonist](https://ranobedb.org/series?tagsInclude=21) - 6 series, 76h 1m
-- [fantasy world](https://ranobedb.org/series?tagsInclude=53) - 6 series, 72h 10m
-- [overpowered](https://ranobedb.org/series?tagsInclude=104) - 5 series, 71h 24m
-- [monster girls](https://ranobedb.org/series?tagsInclude=92) - 5 series, 58h 18m
+- [fantasy world](https://ranobedb.org/series?tagsInclude=53) - 6 series, 75h 49m
+- [overpowered](https://ranobedb.org/series?tagsInclude=104) - 5 series, 72h 28m
+- [monster girls](https://ranobedb.org/series?tagsInclude=92) - 5 series, 59h 40m
 - [heartwarming](https://ranobedb.org/series?tagsInclude=66) - 5 series, 54h 27m
 - [lighthearted](https://ranobedb.org/series?tagsInclude=76) - 5 series, 33h 12m
-- [elf](https://ranobedb.org/series?tagsInclude=47) - 5 series, 31h 11m
-- [slow life](https://ranobedb.org/series?tagsInclude=121) - 4 series, 75h 30m
+- [elf](https://ranobedb.org/series?tagsInclude=47) - 5 series, 32h 33m
+- [slow life](https://ranobedb.org/series?tagsInclude=121) - 4 series, 77h 11m
 - [rpg](https://ranobedb.org/series?tagsInclude=117) - 4 series, 63h 59m
+- [survival](https://ranobedb.org/series?tagsInclude=127) - 4 series, 63h 14m
 - [gamer protagonist](https://ranobedb.org/series?tagsInclude=61) - 4 series, 61h 48m
-- [survival](https://ranobedb.org/series?tagsInclude=127) - 4 series, 59h 35m
+- [video game related](https://ranobedb.org/series?tagsInclude=135) - 4 series, 38h 4m
 - [strong female lead](https://ranobedb.org/series?tagsInclude=125) - 4 series, 36h 49m
-- [video game related](https://ranobedb.org/series?tagsInclude=135) - 4 series, 35h 36m
 - [monster taming](https://ranobedb.org/series?tagsInclude=93) - 4 series, 27h 41m
 - [demon lord](https://ranobedb.org/series?tagsInclude=41) - 3 series, 55h 10m
 - [gender bender](https://ranobedb.org/series?tagsInclude=62) - 3 series, 51h 57m
 - [military](https://ranobedb.org/series?tagsInclude=89) - 3 series, 38h 19m
 - [sword and sorcery](https://ranobedb.org/series?tagsInclude=128) - 3 series, 23h 9m
 - [school](https://ranobedb.org/series?tagsInclude=119) - 3 series, 23h 7m
+- [witch](https://ranobedb.org/series?tagsInclude=142) - 3 series, 19h 3m
 - [otome game](https://ranobedb.org/series?tagsInclude=103) - 3 series, 17h 58m
-- [witch](https://ranobedb.org/series?tagsInclude=142) - 3 series, 17h 18m
 - [cooking](https://ranobedb.org/series?tagsInclude=36) - 3 series, 6h 58m
 - [personal growth](https://ranobedb.org/series?tagsInclude=108) - 2 series, 45h 42m
 - [underdog](https://ranobedb.org/series?tagsInclude=131) - 2 series, 35h 38m
 - [dungeon](https://ranobedb.org/series?tagsInclude=44) - 2 series, 34h 30m
+- [high school](https://ranobedb.org/series?tagsInclude=68) - 2 series, 32h 14m
 - [vrmmo](https://ranobedb.org/series?tagsInclude=139) - 2 series, 31h 23m
-- [high school](https://ranobedb.org/series?tagsInclude=68) - 2 series, 30h 12m
 - [multiple pov](https://ranobedb.org/series?tagsInclude=95) - 2 series, 23h 9m
 - [mecha](https://ranobedb.org/series?tagsInclude=87) - 2 series, 20h 49m
 - [maid](https://ranobedb.org/series?tagsInclude=81) - 2 series, 15h 58m
@@ -82,7 +82,7 @@ Not on RanobeDB, left out: Deep Work, KOReader Quickstart Guide.
 - [not the hero](https://ranobedb.org/series?tagsInclude=97) - 2 series, 6h 57m
 - [medieval](https://ranobedb.org/series?tagsInclude=88) - 2 series, 5h 55m
 - [food](https://ranobedb.org/series?tagsInclude=57) - 2 series, 5h 53m
-- [childhood friend](https://ranobedb.org/series?tagsInclude=32) - 1 series, 36h 14m
+- [childhood friend](https://ranobedb.org/series?tagsInclude=32) - 1 series, 39h 53m
 - [dragons](https://ranobedb.org/series?tagsInclude=43) - 1 series, 30h 25m
 - [humor](https://ranobedb.org/series?tagsInclude=71) - 1 series, 30h 25m
 - [politics](https://ranobedb.org/series?tagsInclude=110) - 1 series, 21h 37m
@@ -109,16 +109,16 @@ Not on RanobeDB, left out: Deep Work, KOReader Quickstart Guide.
 ## Demographics
 
 - [shounen](https://ranobedb.org/series?tagsInclude=19) - 3 series, 39h 50m
-- [shoujo](https://ranobedb.org/series?tagsInclude=18) - 3 series, 13h 26m
+- [shoujo](https://ranobedb.org/series?tagsInclude=18) - 3 series, 16h 57m
 - [seinen](https://ranobedb.org/series?tagsInclude=17) - 1 series, 6h 26m
 
 ## Series by tag
 
 Tags with at least two series, most-read first.
 
-### [manga tie-in](https://ranobedb.org/series?tagsInclude=145) (tag) - 71 series, 682h 53m
+### [manga tie-in](https://ranobedb.org/series?tagsInclude=145) (tag) - 71 series, 700h 25m
 
-- [To Another World... with Land Mines!](https://ranobedb.org/series/9208) - 36h 14m
+- [To Another World... with Land Mines!](https://ranobedb.org/series/9208) - 39h 53m
 - [The Diary of a Middle-Aged Sage's Carefree Life in Another World](https://ranobedb.org/series/5997) - 35h 50m
 - [A Late-Start Tamer's Laid-Back Life](https://ranobedb.org/series/8080) - 31h 11m
 - [Now I'm a Demon Lord! Happily Ever After with Monster Girls in My Dungeon](https://ranobedb.org/series/7422) - 30h 25m
@@ -127,25 +127,25 @@ Tags with at least two series, most-read first.
 - [The Water Magician](https://ranobedb.org/series/11957) - 21h 37m
 - [Demon Lord, Retry!](https://ranobedb.org/series/8702) - 19h 58m
 - [Reborn to Master the Blade: From Hero-King to Extraordinary Squire ♀](https://ranobedb.org/series/10304) - 19h 9m
+- [Peddler in Another World: I Can Go Back to My World Whenever I Want!](https://ranobedb.org/series/10782) - 18h 33m
 - [Death's Daughter and the Ebony Blade](https://ranobedb.org/series/8347) - 17h 30m
 - [Magical Explorer: Reborn as a Side Character in a Fantasy Dating Sim](https://ranobedb.org/series/10289) - 17h 29m
-- [Peddler in Another World: I Can Go Back to My World Whenever I Want!](https://ranobedb.org/series/10782) - 16h 52m
 - [Dimension Wave](https://ranobedb.org/series/10337) - 16h 32m
 - [Isekai Walking](https://ranobedb.org/series/13370) - 16h 29m
 - [She Professed Herself Pupil of the Wise Man](https://ranobedb.org/series/3648) - 16h 14m
 - [Magic Stone Gourmet: Eating Magical Power Made Me The Strongest](https://ranobedb.org/series/8783) - 15h 8m
 - [Let This Grieving Soul Retire: Woe is the Weakling that Leads the Strongest Party](https://ranobedb.org/series/8466) - 14h 54m
 - [EXP Is Golden](https://ranobedb.org/series/14414) - 14h 51m
+- [Witch and Mercenary](https://ranobedb.org/series/14951) - 12h 45m
 - [Disciple of the Lich: Or How I Was Cursed by the Gods and Dropped Into the Abyss!](https://ranobedb.org/series/10920) - 11h 56m
 - [Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!](https://ranobedb.org/series/9708) - 11h 55m
 - [The Hero and the Sage, Reincarnated and Engaged](https://ranobedb.org/series/13447) - 11h 1m
-- [Witch and Mercenary](https://ranobedb.org/series/14951) - 11h 0m
 - [Flung into a New World? Time to Lift the 200-Year Curse!](https://ranobedb.org/series/10470) - 10h 38m
+- [Survival in Another World with My Mistress!](https://ranobedb.org/series/9569) - 10h 37m
 - [Nia Liston: The Merciless Maiden](https://ranobedb.org/series/14006) - 10h 7m
 - [From Villainess to Healer](https://ranobedb.org/series/13419) - 9h 59m
 - [How I Became King by Eating Monsters](https://ranobedb.org/series/15512) - 9h 47m
 - [The Devil Princess](https://ranobedb.org/series/13673) - 9h 21m
-- [Survival in Another World with My Mistress!](https://ranobedb.org/series/9569) - 9h 15m
 - [I'm a Noble on the Brink of Ruin, So I Might as Well Try Mastering Magic](https://ranobedb.org/series/10694) - 9h 6m
 - [Looks like a Job for a Maid! The Tales of a Dismissed Supermaid](https://ranobedb.org/series/13712) - 9h 5m
 - [I've Been Killing Slimes for 300 Years and Maxed Out My Level](https://ranobedb.org/series/6384) - 9h 5m
@@ -157,14 +157,17 @@ Tags with at least two series, most-read first.
 - [Easygoing Territory Defense by the Optimistic Lord: Production Magic Turns a Nameless Village into the Strongest Fortified City](https://ranobedb.org/series/12647) - 6h 32m
 - [The Brilliant Healer's New Life in the Shadows](https://ranobedb.org/series/12697) - 6h 26m
 - [Before the Tutorial Starts: A Few Things I Can Do to Keep the Bosses Alive](https://ranobedb.org/series/14294) - 6h 16m
+- [The Tale of a Little Alchemist Blessed by the Spirits](https://ranobedb.org/series/11893) - 6h 8m
 - [Her Majesty's Swarm](https://ranobedb.org/series/8695) - 6h 6m
+- [The Angel Next Door Spoils Me Rotten](https://ranobedb.org/series/9601) - 5h 42m
+- [The Amazing Village Creator: Slow Living with the Village Building Cheat Skill](https://ranobedb.org/series/11782) - 5h 28m
 - [My Quiet Blacksmith Life in Another World](https://ranobedb.org/series/10386) - 5h 27m
 - [Kunon the Sorcerer Can See](https://ranobedb.org/series/13340) - 5h 25m
+- [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](https://ranobedb.org/series/14258) - 4h 48m
 - [Saint? No! I'm Just a Passing Beast Tamer!: The Invincible Saint and the Quest for Fluff](https://ranobedb.org/series/10722) - 4h 46m
 - [The Tiny Witch from the Deep Woods](https://ranobedb.org/series/15046) - 4h 32m
 - [New Game Plus After Defeating the Last Boss](https://ranobedb.org/series/16055) - 4h 30m
 - [The Accursed Chef and His Pair of Furry Foodies](https://ranobedb.org/series/16806) - 4h 23m
-- [The Amazing Village Creator: Slow Living with the Village Building Cheat Skill](https://ranobedb.org/series/11782) - 4h 23m
 - [The Invincible Little Lady](https://ranobedb.org/series/7127) - 4h 6m
 - [Loner Life in Another World](https://ranobedb.org/series/7643) - 4h 5m
 - [Bofuri: I Don't Want to Get Hurt, so I'll Max Out My Defense.](https://ranobedb.org/series/7247) - 4h 4m
@@ -173,11 +176,8 @@ Tags with at least two series, most-read first.
 - [So I'm a Spider, So What?](https://ranobedb.org/series/5180) - 3h 50m
 - [Secrets of the Silent Witch](https://ranobedb.org/series/12295) - 3h 48m
 - [I Shall Survive Using Potions!](https://ranobedb.org/series/6941) - 3h 43m
-- [The Angel Next Door Spoils Me Rotten](https://ranobedb.org/series/9601) - 3h 40m
 - [The Magical Revolution of the Reincarnated Princess and the Genius Young Lady](https://ranobedb.org/series/10484) - 3h 25m
-- [The Tale of a Little Alchemist Blessed by the Spirits](https://ranobedb.org/series/11893) - 2h 37m
 - [Witches Can't Be Collared](https://ranobedb.org/series/16146) - 2h 26m
-- [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](https://ranobedb.org/series/14258) - 2h 21m
 - [Kusunoki's Garden of Gods](https://ranobedb.org/series/12813) - 2h 13m
 - [Welcome to Japan, Ms. Elf!](https://ranobedb.org/series/8473) - 2h 0m
 - [Didn't I Say to Make My Abilities Average in the Next Life?!](https://ranobedb.org/series/5611) - 2h 0m
@@ -190,7 +190,7 @@ Tags with at least two series, most-read first.
 - [Meals Made to Order: How to Domesticate Your Dragon with Delicacies!](https://ranobedb.org/series/14271) - 1h 23m
 - [Chillin' in Another World with Level 2 Super Cheat Powers](https://ranobedb.org/series/6363) - 1h 23m
 
-### [fantasy](https://ranobedb.org/series?tagsInclude=7) (genre) - 58 series, 552h 9m
+### [fantasy](https://ranobedb.org/series?tagsInclude=7) (genre) - 58 series, 562h 55m
 
 - [The Diary of a Middle-Aged Sage's Carefree Life in Another World](https://ranobedb.org/series/5997) - 35h 50m
 - [A Late-Start Tamer's Laid-Back Life](https://ranobedb.org/series/8080) - 31h 11m
@@ -199,23 +199,23 @@ Tags with at least two series, most-read first.
 - [The Water Magician](https://ranobedb.org/series/11957) - 21h 37m
 - [Demon Lord, Retry!](https://ranobedb.org/series/8702) - 19h 58m
 - [Reborn to Master the Blade: From Hero-King to Extraordinary Squire ♀](https://ranobedb.org/series/10304) - 19h 9m
+- [Peddler in Another World: I Can Go Back to My World Whenever I Want!](https://ranobedb.org/series/10782) - 18h 33m
 - [Death's Daughter and the Ebony Blade](https://ranobedb.org/series/8347) - 17h 30m
 - [Magical Explorer: Reborn as a Side Character in a Fantasy Dating Sim](https://ranobedb.org/series/10289) - 17h 29m
-- [Peddler in Another World: I Can Go Back to My World Whenever I Want!](https://ranobedb.org/series/10782) - 16h 52m
 - [Dimension Wave](https://ranobedb.org/series/10337) - 16h 32m
 - [Isekai Walking](https://ranobedb.org/series/13370) - 16h 29m
 - [She Professed Herself Pupil of the Wise Man](https://ranobedb.org/series/3648) - 16h 14m
 - [Magic Stone Gourmet: Eating Magical Power Made Me The Strongest](https://ranobedb.org/series/8783) - 15h 8m
 - [Let This Grieving Soul Retire: Woe is the Weakling that Leads the Strongest Party](https://ranobedb.org/series/8466) - 14h 54m
+- [Witch and Mercenary](https://ranobedb.org/series/14951) - 12h 45m
 - [Disciple of the Lich: Or How I Was Cursed by the Gods and Dropped Into the Abyss!](https://ranobedb.org/series/10920) - 11h 56m
 - [The Hero and the Sage, Reincarnated and Engaged](https://ranobedb.org/series/13447) - 11h 1m
-- [Witch and Mercenary](https://ranobedb.org/series/14951) - 11h 0m
 - [Flung into a New World? Time to Lift the 200-Year Curse!](https://ranobedb.org/series/10470) - 10h 38m
+- [Survival in Another World with My Mistress!](https://ranobedb.org/series/9569) - 10h 37m
 - [Nia Liston: The Merciless Maiden](https://ranobedb.org/series/14006) - 10h 7m
 - [From Villainess to Healer](https://ranobedb.org/series/13419) - 9h 59m
 - [How I Became King by Eating Monsters](https://ranobedb.org/series/15512) - 9h 47m
 - [The Devil Princess](https://ranobedb.org/series/13673) - 9h 21m
-- [Survival in Another World with My Mistress!](https://ranobedb.org/series/9569) - 9h 15m
 - [I'm a Noble on the Brink of Ruin, So I Might as Well Try Mastering Magic](https://ranobedb.org/series/10694) - 9h 6m
 - [Looks like a Job for a Maid! The Tales of a Dismissed Supermaid](https://ranobedb.org/series/13712) - 9h 5m
 - [I've Been Killing Slimes for 300 Years and Maxed Out My Level](https://ranobedb.org/series/6384) - 9h 5m
@@ -225,8 +225,10 @@ Tags with at least two series, most-read first.
 - [Easygoing Territory Defense by the Optimistic Lord: Production Magic Turns a Nameless Village into the Strongest Fortified City](https://ranobedb.org/series/12647) - 6h 32m
 - [The Brilliant Healer's New Life in the Shadows](https://ranobedb.org/series/12697) - 6h 26m
 - [Before the Tutorial Starts: A Few Things I Can Do to Keep the Bosses Alive](https://ranobedb.org/series/14294) - 6h 16m
+- [The Tale of a Little Alchemist Blessed by the Spirits](https://ranobedb.org/series/11893) - 6h 8m
 - [Her Majesty's Swarm](https://ranobedb.org/series/8695) - 6h 6m
 - [Kunon the Sorcerer Can See](https://ranobedb.org/series/13340) - 5h 25m
+- [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](https://ranobedb.org/series/14258) - 4h 48m
 - [Saint? No! I'm Just a Passing Beast Tamer!: The Invincible Saint and the Quest for Fluff](https://ranobedb.org/series/10722) - 4h 46m
 - [New Game Plus After Defeating the Last Boss](https://ranobedb.org/series/16055) - 4h 30m
 - [The Invincible Little Lady](https://ranobedb.org/series/7127) - 4h 6m
@@ -238,9 +240,7 @@ Tags with at least two series, most-read first.
 - [Secrets of the Silent Witch](https://ranobedb.org/series/12295) - 3h 48m
 - [I Shall Survive Using Potions!](https://ranobedb.org/series/6941) - 3h 43m
 - [The Magical Revolution of the Reincarnated Princess and the Genius Young Lady](https://ranobedb.org/series/10484) - 3h 25m
-- [The Tale of a Little Alchemist Blessed by the Spirits](https://ranobedb.org/series/11893) - 2h 37m
 - [Witches Can't Be Collared](https://ranobedb.org/series/16146) - 2h 26m
-- [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](https://ranobedb.org/series/14258) - 2h 21m
 - [Kusunoki's Garden of Gods](https://ranobedb.org/series/12813) - 2h 13m
 - [Welcome to Japan, Ms. Elf!](https://ranobedb.org/series/8473) - 2h 0m
 - [Didn't I Say to Make My Abilities Average in the Next Life?!](https://ranobedb.org/series/5611) - 2h 0m
@@ -251,23 +251,23 @@ Tags with at least two series, most-read first.
 - [Chillin' in Another World with Level 2 Super Cheat Powers](https://ranobedb.org/series/6363) - 1h 23m
 - [RVing My Way into Exile with My Beloved Cat: This Villainess Is Trippin'](https://ranobedb.org/series/15419) - 1h 7m
 
-### [isekai](https://ranobedb.org/series?tagsInclude=73) (tag) - 38 series, 382h 4m
+### [isekai](https://ranobedb.org/series?tagsInclude=73) (tag) - 38 series, 389h 50m
 
-- [To Another World... with Land Mines!](https://ranobedb.org/series/9208) - 36h 14m
+- [To Another World... with Land Mines!](https://ranobedb.org/series/9208) - 39h 53m
 - [The Diary of a Middle-Aged Sage's Carefree Life in Another World](https://ranobedb.org/series/5997) - 35h 50m
 - [Now I'm a Demon Lord! Happily Ever After with Monster Girls in My Dungeon](https://ranobedb.org/series/7422) - 30h 25m
 - [The Water Magician](https://ranobedb.org/series/11957) - 21h 37m
 - [Demon Lord, Retry!](https://ranobedb.org/series/8702) - 19h 58m
+- [Peddler in Another World: I Can Go Back to My World Whenever I Want!](https://ranobedb.org/series/10782) - 18h 33m
 - [Magical Explorer: Reborn as a Side Character in a Fantasy Dating Sim](https://ranobedb.org/series/10289) - 17h 29m
-- [Peddler in Another World: I Can Go Back to My World Whenever I Want!](https://ranobedb.org/series/10782) - 16h 52m
 - [Isekai Walking](https://ranobedb.org/series/13370) - 16h 29m
 - [She Professed Herself Pupil of the Wise Man](https://ranobedb.org/series/3648) - 16h 14m
 - [Magic Stone Gourmet: Eating Magical Power Made Me The Strongest](https://ranobedb.org/series/8783) - 15h 8m
 - [Disciple of the Lich: Or How I Was Cursed by the Gods and Dropped Into the Abyss!](https://ranobedb.org/series/10920) - 11h 56m
 - [Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!](https://ranobedb.org/series/9708) - 11h 55m
 - [Flung into a New World? Time to Lift the 200-Year Curse!](https://ranobedb.org/series/10470) - 10h 38m
+- [Survival in Another World with My Mistress!](https://ranobedb.org/series/9569) - 10h 37m
 - [From Villainess to Healer](https://ranobedb.org/series/13419) - 9h 59m
-- [Survival in Another World with My Mistress!](https://ranobedb.org/series/9569) - 9h 15m
 - [I've Been Killing Slimes for 300 Years and Maxed Out My Level](https://ranobedb.org/series/6384) - 9h 5m
 - [I'm the Evil Lord of an Intergalactic Empire!](https://ranobedb.org/series/11131) - 8h 53m
 - [The Isle of Paramounts: Reborn into a Slow Life Among the Strongest in the World](https://ranobedb.org/series/13007) - 8h 19m
@@ -275,10 +275,10 @@ Tags with at least two series, most-read first.
 - [Easygoing Territory Defense by the Optimistic Lord: Production Magic Turns a Nameless Village into the Strongest Fortified City](https://ranobedb.org/series/12647) - 6h 32m
 - [Before the Tutorial Starts: A Few Things I Can Do to Keep the Bosses Alive](https://ranobedb.org/series/14294) - 6h 16m
 - [Her Majesty's Swarm](https://ranobedb.org/series/8695) - 6h 6m
+- [The Amazing Village Creator: Slow Living with the Village Building Cheat Skill](https://ranobedb.org/series/11782) - 5h 28m
 - [My Quiet Blacksmith Life in Another World](https://ranobedb.org/series/10386) - 5h 27m
 - [Saint? No! I'm Just a Passing Beast Tamer!: The Invincible Saint and the Quest for Fluff](https://ranobedb.org/series/10722) - 4h 46m
 - [The Accursed Chef and His Pair of Furry Foodies](https://ranobedb.org/series/16806) - 4h 23m
-- [The Amazing Village Creator: Slow Living with the Village Building Cheat Skill](https://ranobedb.org/series/11782) - 4h 23m
 - [The Invincible Little Lady](https://ranobedb.org/series/7127) - 4h 6m
 - [Loner Life in Another World](https://ranobedb.org/series/7643) - 4h 5m
 - [So I'm a Spider, So What?](https://ranobedb.org/series/5180) - 3h 50m
@@ -292,7 +292,7 @@ Tags with at least two series, most-read first.
 - [Fluffy Café in Another World](https://ranobedb.org/series/11019) - 1h 27m
 - [Chillin' in Another World with Level 2 Super Cheat Powers](https://ranobedb.org/series/6363) - 1h 23m
 
-### [comedy](https://ranobedb.org/series?tagsInclude=4) (genre) - 36 series, 332h 31m
+### [comedy](https://ranobedb.org/series?tagsInclude=4) (genre) - 36 series, 338h 23m
 
 - [The Diary of a Middle-Aged Sage's Carefree Life in Another World](https://ranobedb.org/series/5997) - 35h 50m
 - [A Late-Start Tamer's Laid-Back Life](https://ranobedb.org/series/8080) - 31h 11m
@@ -304,9 +304,9 @@ Tags with at least two series, most-read first.
 - [Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!](https://ranobedb.org/series/9708) - 11h 55m
 - [The Hero and the Sage, Reincarnated and Engaged](https://ranobedb.org/series/13447) - 11h 1m
 - [Flung into a New World? Time to Lift the 200-Year Curse!](https://ranobedb.org/series/10470) - 10h 38m
+- [Survival in Another World with My Mistress!](https://ranobedb.org/series/9569) - 10h 37m
 - [How I Became King by Eating Monsters](https://ranobedb.org/series/15512) - 9h 47m
 - [The Devil Princess](https://ranobedb.org/series/13673) - 9h 21m
-- [Survival in Another World with My Mistress!](https://ranobedb.org/series/9569) - 9h 15m
 - [Looks like a Job for a Maid! The Tales of a Dismissed Supermaid](https://ranobedb.org/series/13712) - 9h 5m
 - [I've Been Killing Slimes for 300 Years and Maxed Out My Level](https://ranobedb.org/series/6384) - 9h 5m
 - [I'm the Evil Lord of an Intergalactic Empire!](https://ranobedb.org/series/11131) - 8h 53m
@@ -314,7 +314,9 @@ Tags with at least two series, most-read first.
 - [Dragon Daddy Diaries: A Girl Grows to Greatness](https://ranobedb.org/series/11355) - 6h 42m
 - [Easygoing Territory Defense by the Optimistic Lord: Production Magic Turns a Nameless Village into the Strongest Fortified City](https://ranobedb.org/series/12647) - 6h 32m
 - [The Brilliant Healer's New Life in the Shadows](https://ranobedb.org/series/12697) - 6h 26m
+- [The Angel Next Door Spoils Me Rotten](https://ranobedb.org/series/9601) - 5h 42m
 - [Kunon the Sorcerer Can See](https://ranobedb.org/series/13340) - 5h 25m
+- [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](https://ranobedb.org/series/14258) - 4h 48m
 - [Saint? No! I'm Just a Passing Beast Tamer!: The Invincible Saint and the Quest for Fluff](https://ranobedb.org/series/10722) - 4h 46m
 - [Loner Life in Another World](https://ranobedb.org/series/7643) - 4h 5m
 - [Bofuri: I Don't Want to Get Hurt, so I'll Max Out My Defense.](https://ranobedb.org/series/7247) - 4h 4m
@@ -322,18 +324,16 @@ Tags with at least two series, most-read first.
 - [So I'm a Spider, So What?](https://ranobedb.org/series/5180) - 3h 50m
 - [Secrets of the Silent Witch](https://ranobedb.org/series/12295) - 3h 48m
 - [I Shall Survive Using Potions!](https://ranobedb.org/series/6941) - 3h 43m
-- [The Angel Next Door Spoils Me Rotten](https://ranobedb.org/series/9601) - 3h 40m
 - [The Magical Revolution of the Reincarnated Princess and the Genius Young Lady](https://ranobedb.org/series/10484) - 3h 25m
-- [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](https://ranobedb.org/series/14258) - 2h 21m
 - [Kusunoki's Garden of Gods](https://ranobedb.org/series/12813) - 2h 13m
 - [Didn't I Say to Make My Abilities Average in the Next Life?!](https://ranobedb.org/series/5611) - 2h 0m
 - [Fired? But I Maintain All the Software!](https://ranobedb.org/series/12127) - 1h 28m
 - [Fluffy Café in Another World](https://ranobedb.org/series/11019) - 1h 27m
 - [Chillin' in Another World with Level 2 Super Cheat Powers](https://ranobedb.org/series/6363) - 1h 23m
 
-### [adventure](https://ranobedb.org/series?tagsInclude=2) (genre) - 32 series, 374h 57m
+### [adventure](https://ranobedb.org/series?tagsInclude=2) (genre) - 32 series, 382h 25m
 
-- [To Another World... with Land Mines!](https://ranobedb.org/series/9208) - 36h 14m
+- [To Another World... with Land Mines!](https://ranobedb.org/series/9208) - 39h 53m
 - [The Diary of a Middle-Aged Sage's Carefree Life in Another World](https://ranobedb.org/series/5997) - 35h 50m
 - [A Late-Start Tamer's Laid-Back Life](https://ranobedb.org/series/8080) - 31h 11m
 - [Now I'm a Demon Lord! Happily Ever After with Monster Girls in My Dungeon](https://ranobedb.org/series/7422) - 30h 25m
@@ -345,13 +345,14 @@ Tags with at least two series, most-read first.
 - [Magic Stone Gourmet: Eating Magical Power Made Me The Strongest](https://ranobedb.org/series/8783) - 15h 8m
 - [Let This Grieving Soul Retire: Woe is the Weakling that Leads the Strongest Party](https://ranobedb.org/series/8466) - 14h 54m
 - [EXP Is Golden](https://ranobedb.org/series/14414) - 14h 51m
+- [Survival in Another World with My Mistress!](https://ranobedb.org/series/9569) - 10h 37m
 - [From Villainess to Healer](https://ranobedb.org/series/13419) - 9h 59m
-- [Survival in Another World with My Mistress!](https://ranobedb.org/series/9569) - 9h 15m
 - [Looks like a Job for a Maid! The Tales of a Dismissed Supermaid](https://ranobedb.org/series/13712) - 9h 5m
 - [I'm the Evil Lord of an Intergalactic Empire!](https://ranobedb.org/series/11131) - 8h 53m
 - [Dragon Daddy Diaries: A Girl Grows to Greatness](https://ranobedb.org/series/11355) - 6h 42m
 - [The Brilliant Healer's New Life in the Shadows](https://ranobedb.org/series/12697) - 6h 26m
 - [Before the Tutorial Starts: A Few Things I Can Do to Keep the Bosses Alive](https://ranobedb.org/series/14294) - 6h 16m
+- [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](https://ranobedb.org/series/14258) - 4h 48m
 - [Saint? No! I'm Just a Passing Beast Tamer!: The Invincible Saint and the Quest for Fluff](https://ranobedb.org/series/10722) - 4h 46m
 - [The Tiny Witch from the Deep Woods](https://ranobedb.org/series/15046) - 4h 32m
 - [New Game Plus After Defeating the Last Boss](https://ranobedb.org/series/16055) - 4h 30m
@@ -363,10 +364,9 @@ Tags with at least two series, most-read first.
 - [Secrets of the Silent Witch](https://ranobedb.org/series/12295) - 3h 48m
 - [The Magical Revolution of the Reincarnated Princess and the Genius Young Lady](https://ranobedb.org/series/10484) - 3h 25m
 - [Witches Can't Be Collared](https://ranobedb.org/series/16146) - 2h 26m
-- [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](https://ranobedb.org/series/14258) - 2h 21m
 - [Making Magic: The Sweet Life of a Witch Who Knows an Infinite MP Loophole](https://ranobedb.org/series/10375) - 1h 45m
 
-### [anime tie-in](https://ranobedb.org/series?tagsInclude=26) (tag) - 31 series, 238h 48m
+### [anime tie-in](https://ranobedb.org/series?tagsInclude=26) (tag) - 31 series, 245h 3m
 
 - [The Water Magician](https://ranobedb.org/series/11957) - 21h 37m
 - [Demon Lord, Retry!](https://ranobedb.org/series/8702) - 19h 58m
@@ -374,8 +374,8 @@ Tags with at least two series, most-read first.
 - [Magical Explorer: Reborn as a Side Character in a Fantasy Dating Sim](https://ranobedb.org/series/10289) - 17h 29m
 - [She Professed Herself Pupil of the Wise Man](https://ranobedb.org/series/3648) - 16h 14m
 - [Let This Grieving Soul Retire: Woe is the Weakling that Leads the Strongest Party](https://ranobedb.org/series/8466) - 14h 54m
+- [Witch and Mercenary](https://ranobedb.org/series/14951) - 12h 45m
 - [Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!](https://ranobedb.org/series/9708) - 11h 55m
-- [Witch and Mercenary](https://ranobedb.org/series/14951) - 11h 0m
 - [Nia Liston: The Merciless Maiden](https://ranobedb.org/series/14006) - 10h 7m
 - [I'm a Noble on the Brink of Ruin, So I Might as Well Try Mastering Magic](https://ranobedb.org/series/10694) - 9h 6m
 - [I've Been Killing Slimes for 300 Years and Maxed Out My Level](https://ranobedb.org/series/6384) - 9h 5m
@@ -383,16 +383,16 @@ Tags with at least two series, most-read first.
 - [Heroine? Saint? No, I'm an All-Works Maid (And Proud of It)!](https://ranobedb.org/series/10676) - 6h 52m
 - [Easygoing Territory Defense by the Optimistic Lord: Production Magic Turns a Nameless Village into the Strongest Fortified City](https://ranobedb.org/series/12647) - 6h 32m
 - [The Brilliant Healer's New Life in the Shadows](https://ranobedb.org/series/12697) - 6h 26m
+- [The Angel Next Door Spoils Me Rotten](https://ranobedb.org/series/9601) - 5h 42m
 - [Kunon the Sorcerer Can See](https://ranobedb.org/series/13340) - 5h 25m
+- [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](https://ranobedb.org/series/14258) - 4h 48m
 - [Loner Life in Another World](https://ranobedb.org/series/7643) - 4h 5m
 - [Bofuri: I Don't Want to Get Hurt, so I'll Max Out My Defense.](https://ranobedb.org/series/7247) - 4h 4m
 - [Heir to a Monstermancer](https://ranobedb.org/series/17608) - 4h 1m
 - [So I'm a Spider, So What?](https://ranobedb.org/series/5180) - 3h 50m
 - [Secrets of the Silent Witch](https://ranobedb.org/series/12295) - 3h 48m
 - [I Shall Survive Using Potions!](https://ranobedb.org/series/6941) - 3h 43m
-- [The Angel Next Door Spoils Me Rotten](https://ranobedb.org/series/9601) - 3h 40m
 - [The Magical Revolution of the Reincarnated Princess and the Genius Young Lady](https://ranobedb.org/series/10484) - 3h 25m
-- [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](https://ranobedb.org/series/14258) - 2h 21m
 - [Kusunoki's Garden of Gods](https://ranobedb.org/series/12813) - 2h 13m
 - [Welcome to Japan, Ms. Elf!](https://ranobedb.org/series/8473) - 2h 0m
 - [Didn't I Say to Make My Abilities Average in the Next Life?!](https://ranobedb.org/series/5611) - 2h 0m
@@ -400,21 +400,21 @@ Tags with at least two series, most-read first.
 - [Fired? But I Maintain All the Software!](https://ranobedb.org/series/12127) - 1h 28m
 - [Chillin' in Another World with Level 2 Super Cheat Powers](https://ranobedb.org/series/6363) - 1h 23m
 
-### [male protagonist](https://ranobedb.org/series?tagsInclude=82) (tag) - 30 series, 321h 0m
+### [male protagonist](https://ranobedb.org/series?tagsInclude=82) (tag) - 30 series, 325h 7m
 
 - [A Late-Start Tamer's Laid-Back Life](https://ranobedb.org/series/8080) - 31h 11m
 - [Now I'm a Demon Lord! Happily Ever After with Monster Girls in My Dungeon](https://ranobedb.org/series/7422) - 30h 25m
 - [An Introvert's Hookup Hiccups: This Gyaru Is Head Over Heels for Me!](https://ranobedb.org/series/12984) - 26h 32m
 - [The Water Magician](https://ranobedb.org/series/11957) - 21h 37m
+- [Peddler in Another World: I Can Go Back to My World Whenever I Want!](https://ranobedb.org/series/10782) - 18h 33m
 - [Magical Explorer: Reborn as a Side Character in a Fantasy Dating Sim](https://ranobedb.org/series/10289) - 17h 29m
-- [Peddler in Another World: I Can Go Back to My World Whenever I Want!](https://ranobedb.org/series/10782) - 16h 52m
 - [Isekai Walking](https://ranobedb.org/series/13370) - 16h 29m
 - [Magic Stone Gourmet: Eating Magical Power Made Me The Strongest](https://ranobedb.org/series/8783) - 15h 8m
 - [Let This Grieving Soul Retire: Woe is the Weakling that Leads the Strongest Party](https://ranobedb.org/series/8466) - 14h 54m
 - [Disciple of the Lich: Or How I Was Cursed by the Gods and Dropped Into the Abyss!](https://ranobedb.org/series/10920) - 11h 56m
 - [Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!](https://ranobedb.org/series/9708) - 11h 55m
 - [Flung into a New World? Time to Lift the 200-Year Curse!](https://ranobedb.org/series/10470) - 10h 38m
-- [Survival in Another World with My Mistress!](https://ranobedb.org/series/9569) - 9h 15m
+- [Survival in Another World with My Mistress!](https://ranobedb.org/series/9569) - 10h 37m
 - [I'm a Noble on the Brink of Ruin, So I Might as Well Try Mastering Magic](https://ranobedb.org/series/10694) - 9h 6m
 - [I'm the Evil Lord of an Intergalactic Empire!](https://ranobedb.org/series/11131) - 8h 53m
 - [The Isle of Paramounts: Reborn into a Slow Life Among the Strongest in the World](https://ranobedb.org/series/13007) - 8h 19m
@@ -422,10 +422,10 @@ Tags with at least two series, most-read first.
 - [Easygoing Territory Defense by the Optimistic Lord: Production Magic Turns a Nameless Village into the Strongest Fortified City](https://ranobedb.org/series/12647) - 6h 32m
 - [The Brilliant Healer's New Life in the Shadows](https://ranobedb.org/series/12697) - 6h 26m
 - [Before the Tutorial Starts: A Few Things I Can Do to Keep the Bosses Alive](https://ranobedb.org/series/14294) - 6h 16m
+- [The Amazing Village Creator: Slow Living with the Village Building Cheat Skill](https://ranobedb.org/series/11782) - 5h 28m
 - [My Quiet Blacksmith Life in Another World](https://ranobedb.org/series/10386) - 5h 27m
 - [Kunon the Sorcerer Can See](https://ranobedb.org/series/13340) - 5h 25m
 - [New Game Plus After Defeating the Last Boss](https://ranobedb.org/series/16055) - 4h 30m
-- [The Amazing Village Creator: Slow Living with the Village Building Cheat Skill](https://ranobedb.org/series/11782) - 4h 23m
 - [Loner Life in Another World](https://ranobedb.org/series/7643) - 4h 5m
 - [The Poison King: Now that I've Gained Ultimate Power, the Bewitching Beauties in My Harem Can't Get Enough of Me](https://ranobedb.org/series/15011) - 3h 55m
 - [Kusunoki's Garden of Gods](https://ranobedb.org/series/12813) - 2h 13m
@@ -433,16 +433,16 @@ Tags with at least two series, most-read first.
 - [Fluffy Café in Another World](https://ranobedb.org/series/11019) - 1h 27m
 - [Chillin' in Another World with Level 2 Super Cheat Powers](https://ranobedb.org/series/6363) - 1h 23m
 
-### [magic](https://ranobedb.org/series?tagsInclude=78) (tag) - 28 series, 283h 5m
+### [magic](https://ranobedb.org/series?tagsInclude=78) (tag) - 28 series, 292h 1m
 
-- [To Another World... with Land Mines!](https://ranobedb.org/series/9208) - 36h 14m
+- [To Another World... with Land Mines!](https://ranobedb.org/series/9208) - 39h 53m
 - [The Diary of a Middle-Aged Sage's Carefree Life in Another World](https://ranobedb.org/series/5997) - 35h 50m
 - [Now I'm a Demon Lord! Happily Ever After with Monster Girls in My Dungeon](https://ranobedb.org/series/7422) - 30h 25m
 - [The Water Magician](https://ranobedb.org/series/11957) - 21h 37m
 - [Death's Daughter and the Ebony Blade](https://ranobedb.org/series/8347) - 17h 30m
 - [Magical Explorer: Reborn as a Side Character in a Fantasy Dating Sim](https://ranobedb.org/series/10289) - 17h 29m
+- [Witch and Mercenary](https://ranobedb.org/series/14951) - 12h 45m
 - [The Hero and the Sage, Reincarnated and Engaged](https://ranobedb.org/series/13447) - 11h 1m
-- [Witch and Mercenary](https://ranobedb.org/series/14951) - 11h 0m
 - [Flung into a New World? Time to Lift the 200-Year Curse!](https://ranobedb.org/series/10470) - 10h 38m
 - [Nia Liston: The Merciless Maiden](https://ranobedb.org/series/14006) - 10h 7m
 - [I'm a Noble on the Brink of Ruin, So I Might as Well Try Mastering Magic](https://ranobedb.org/series/10694) - 9h 6m
@@ -450,21 +450,21 @@ Tags with at least two series, most-read first.
 - [Heroine? Saint? No, I'm an All-Works Maid (And Proud of It)!](https://ranobedb.org/series/10676) - 6h 52m
 - [Easygoing Territory Defense by the Optimistic Lord: Production Magic Turns a Nameless Village into the Strongest Fortified City](https://ranobedb.org/series/12647) - 6h 32m
 - [The Brilliant Healer's New Life in the Shadows](https://ranobedb.org/series/12697) - 6h 26m
+- [The Amazing Village Creator: Slow Living with the Village Building Cheat Skill](https://ranobedb.org/series/11782) - 5h 28m
 - [Kunon the Sorcerer Can See](https://ranobedb.org/series/13340) - 5h 25m
+- [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](https://ranobedb.org/series/14258) - 4h 48m
 - [The Accursed Chef and His Pair of Furry Foodies](https://ranobedb.org/series/16806) - 4h 23m
-- [The Amazing Village Creator: Slow Living with the Village Building Cheat Skill](https://ranobedb.org/series/11782) - 4h 23m
 - [The Invincible Little Lady](https://ranobedb.org/series/7127) - 4h 6m
 - [Loner Life in Another World](https://ranobedb.org/series/7643) - 4h 5m
 - [The Poison King: Now that I've Gained Ultimate Power, the Bewitching Beauties in My Harem Can't Get Enough of Me](https://ranobedb.org/series/15011) - 3h 55m
 - [Secrets of the Silent Witch](https://ranobedb.org/series/12295) - 3h 48m
 - [The Magical Revolution of the Reincarnated Princess and the Genius Young Lady](https://ranobedb.org/series/10484) - 3h 25m
-- [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](https://ranobedb.org/series/14258) - 2h 21m
 - [Welcome to Japan, Ms. Elf!](https://ranobedb.org/series/8473) - 2h 0m
 - [A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires](https://ranobedb.org/series/13495) - 1h 51m
 - [Making Magic: The Sweet Life of a Witch Who Knows an Infinite MP Loophole](https://ranobedb.org/series/10375) - 1h 45m
 - [The Fearsome Witch Teaches in Another World](https://ranobedb.org/series/12606) - 1h 32m
 
-### [female protagonist](https://ranobedb.org/series?tagsInclude=54) (tag) - 25 series, 182h 49m
+### [female protagonist](https://ranobedb.org/series?tagsInclude=54) (tag) - 25 series, 185h 17m
 
 - [Free Life Fantasy Online: Immortal Princess](https://ranobedb.org/series/8809) - 22h 29m
 - [Reborn to Master the Blade: From Hero-King to Extraordinary Squire ♀](https://ranobedb.org/series/10304) - 19h 9m
@@ -477,6 +477,7 @@ Tags with at least two series, most-read first.
 - [Looks like a Job for a Maid! The Tales of a Dismissed Supermaid](https://ranobedb.org/series/13712) - 9h 5m
 - [Heroine? Saint? No, I'm an All-Works Maid (And Proud of It)!](https://ranobedb.org/series/10676) - 6h 52m
 - [Her Majesty's Swarm](https://ranobedb.org/series/8695) - 6h 6m
+- [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](https://ranobedb.org/series/14258) - 4h 48m
 - [Saint? No! I'm Just a Passing Beast Tamer!: The Invincible Saint and the Quest for Fluff](https://ranobedb.org/series/10722) - 4h 46m
 - [The Tiny Witch from the Deep Woods](https://ranobedb.org/series/15046) - 4h 32m
 - [The Invincible Little Lady](https://ranobedb.org/series/7127) - 4h 6m
@@ -484,7 +485,6 @@ Tags with at least two series, most-read first.
 - [So I'm a Spider, So What?](https://ranobedb.org/series/5180) - 3h 50m
 - [Secrets of the Silent Witch](https://ranobedb.org/series/12295) - 3h 48m
 - [I Shall Survive Using Potions!](https://ranobedb.org/series/6941) - 3h 43m
-- [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](https://ranobedb.org/series/14258) - 2h 21m
 - [Didn't I Say to Make My Abilities Average in the Next Life?!](https://ranobedb.org/series/5611) - 2h 0m
 - [A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires](https://ranobedb.org/series/13495) - 1h 51m
 - [Making Magic: The Sweet Life of a Witch Who Knows an Infinite MP Loophole](https://ranobedb.org/series/10375) - 1h 45m
@@ -492,9 +492,9 @@ Tags with at least two series, most-read first.
 - [Fired? But I Maintain All the Software!](https://ranobedb.org/series/12127) - 1h 28m
 - [RVing My Way into Exile with My Beloved Cat: This Villainess Is Trippin'](https://ranobedb.org/series/15419) - 1h 7m
 
-### [reincarnation](https://ranobedb.org/series?tagsInclude=112) (tag) - 24 series, 282h 33m
+### [reincarnation](https://ranobedb.org/series?tagsInclude=112) (tag) - 24 series, 286h 12m
 
-- [To Another World... with Land Mines!](https://ranobedb.org/series/9208) - 36h 14m
+- [To Another World... with Land Mines!](https://ranobedb.org/series/9208) - 39h 53m
 - [The Diary of a Middle-Aged Sage's Carefree Life in Another World](https://ranobedb.org/series/5997) - 35h 50m
 - [Now I'm a Demon Lord! Happily Ever After with Monster Girls in My Dungeon](https://ranobedb.org/series/7422) - 30h 25m
 - [The Water Magician](https://ranobedb.org/series/11957) - 21h 37m
@@ -519,27 +519,27 @@ Tags with at least two series, most-read first.
 - [The Fearsome Witch Teaches in Another World](https://ranobedb.org/series/12606) - 1h 32m
 - [RVing My Way into Exile with My Beloved Cat: This Villainess Is Trippin'](https://ranobedb.org/series/15419) - 1h 7m
 
-### [action](https://ranobedb.org/series?tagsInclude=1) (genre) - 17 series, 176h 49m
+### [action](https://ranobedb.org/series?tagsInclude=1) (genre) - 17 series, 181h 2m
 
 - [Now I'm a Demon Lord! Happily Ever After with Monster Girls in My Dungeon](https://ranobedb.org/series/7422) - 30h 25m
 - [Free Life Fantasy Online: Immortal Princess](https://ranobedb.org/series/8809) - 22h 29m
 - [The Water Magician](https://ranobedb.org/series/11957) - 21h 37m
 - [Magical Explorer: Reborn as a Side Character in a Fantasy Dating Sim](https://ranobedb.org/series/10289) - 17h 29m
 - [Let This Grieving Soul Retire: Woe is the Weakling that Leads the Strongest Party](https://ranobedb.org/series/8466) - 14h 54m
+- [Witch and Mercenary](https://ranobedb.org/series/14951) - 12h 45m
 - [Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!](https://ranobedb.org/series/9708) - 11h 55m
-- [Witch and Mercenary](https://ranobedb.org/series/14951) - 11h 0m
 - [Nia Liston: The Merciless Maiden](https://ranobedb.org/series/14006) - 10h 7m
 - [Before the Tutorial Starts: A Few Things I Can Do to Keep the Bosses Alive](https://ranobedb.org/series/14294) - 6h 16m
 - [Her Majesty's Swarm](https://ranobedb.org/series/8695) - 6h 6m
+- [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](https://ranobedb.org/series/14258) - 4h 48m
 - [New Game Plus After Defeating the Last Boss](https://ranobedb.org/series/16055) - 4h 30m
 - [Bofuri: I Don't Want to Get Hurt, so I'll Max Out My Defense.](https://ranobedb.org/series/7247) - 4h 4m
 - [So I'm a Spider, So What?](https://ranobedb.org/series/5180) - 3h 50m
 - [Secrets of the Silent Witch](https://ranobedb.org/series/12295) - 3h 48m
 - [The Magical Revolution of the Reincarnated Princess and the Genius Young Lady](https://ranobedb.org/series/10484) - 3h 25m
 - [Witches Can't Be Collared](https://ranobedb.org/series/16146) - 2h 26m
-- [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](https://ranobedb.org/series/14258) - 2h 21m
 
-### [op protagonist](https://ranobedb.org/series?tagsInclude=99) (tag) - 17 series, 147h 28m
+### [op protagonist](https://ranobedb.org/series?tagsInclude=99) (tag) - 17 series, 148h 33m
 
 - [The Diary of a Middle-Aged Sage's Carefree Life in Another World](https://ranobedb.org/series/5997) - 35h 50m
 - [Death's Daughter and the Ebony Blade](https://ranobedb.org/series/8347) - 17h 30m
@@ -550,8 +550,8 @@ Tags with at least two series, most-read first.
 - [I'm the Evil Lord of an Intergalactic Empire!](https://ranobedb.org/series/11131) - 8h 53m
 - [Heroine? Saint? No, I'm an All-Works Maid (And Proud of It)!](https://ranobedb.org/series/10676) - 6h 52m
 - [The Brilliant Healer's New Life in the Shadows](https://ranobedb.org/series/12697) - 6h 26m
+- [The Amazing Village Creator: Slow Living with the Village Building Cheat Skill](https://ranobedb.org/series/11782) - 5h 28m
 - [Saint? No! I'm Just a Passing Beast Tamer!: The Invincible Saint and the Quest for Fluff](https://ranobedb.org/series/10722) - 4h 46m
-- [The Amazing Village Creator: Slow Living with the Village Building Cheat Skill](https://ranobedb.org/series/11782) - 4h 23m
 - [The Invincible Little Lady](https://ranobedb.org/series/7127) - 4h 6m
 - [The Poison King: Now that I've Gained Ultimate Power, the Bewitching Beauties in My Harem Can't Get Enough of Me](https://ranobedb.org/series/15011) - 3h 55m
 - [Secrets of the Silent Witch](https://ranobedb.org/series/12295) - 3h 48m
@@ -559,7 +559,7 @@ Tags with at least two series, most-read first.
 - [The Fearsome Witch Teaches in Another World](https://ranobedb.org/series/12606) - 1h 32m
 - [Chillin' in Another World with Level 2 Super Cheat Powers](https://ranobedb.org/series/6363) - 1h 23m
 
-### [slice of life](https://ranobedb.org/series?tagsInclude=13) (genre) - 12 series, 132h 22m
+### [slice of life](https://ranobedb.org/series?tagsInclude=13) (genre) - 12 series, 134h 24m
 
 - [A Late-Start Tamer's Laid-Back Life](https://ranobedb.org/series/8080) - 31h 11m
 - [An Introvert's Hookup Hiccups: This Gyaru Is Head Over Heels for Me!](https://ranobedb.org/series/12984) - 26h 32m
@@ -567,19 +567,19 @@ Tags with at least two series, most-read first.
 - [Dimension Wave](https://ranobedb.org/series/10337) - 16h 32m
 - [I've Been Killing Slimes for 300 Years and Maxed Out My Level](https://ranobedb.org/series/6384) - 9h 5m
 - [Long Story Short, I'm Living in the Mountains](https://ranobedb.org/series/14268) - 6h 35m
+- [The Angel Next Door Spoils Me Rotten](https://ranobedb.org/series/9601) - 5h 42m
 - [My Quiet Blacksmith Life in Another World](https://ranobedb.org/series/10386) - 5h 27m
 - [Kunon the Sorcerer Can See](https://ranobedb.org/series/13340) - 5h 25m
-- [The Angel Next Door Spoils Me Rotten](https://ranobedb.org/series/9601) - 3h 40m
 - [Kusunoki's Garden of Gods](https://ranobedb.org/series/12813) - 2h 13m
 - [Welcome to Japan, Ms. Elf!](https://ranobedb.org/series/8473) - 2h 0m
 - [RVing My Way into Exile with My Beloved Cat: This Villainess Is Trippin'](https://ranobedb.org/series/15419) - 1h 7m
 
-### [harem](https://ranobedb.org/series?tagsInclude=65) (tag) - 10 series, 107h 18m
+### [harem](https://ranobedb.org/series?tagsInclude=65) (tag) - 10 series, 108h 40m
 
 - [Now I'm a Demon Lord! Happily Ever After with Monster Girls in My Dungeon](https://ranobedb.org/series/7422) - 30h 25m
 - [Let This Grieving Soul Retire: Woe is the Weakling that Leads the Strongest Party](https://ranobedb.org/series/8466) - 14h 54m
 - [Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!](https://ranobedb.org/series/9708) - 11h 55m
-- [Survival in Another World with My Mistress!](https://ranobedb.org/series/9569) - 9h 15m
+- [Survival in Another World with My Mistress!](https://ranobedb.org/series/9569) - 10h 37m
 - [I'm a Noble on the Brink of Ruin, So I Might as Well Try Mastering Magic](https://ranobedb.org/series/10694) - 9h 6m
 - [I'm the Evil Lord of an Intergalactic Empire!](https://ranobedb.org/series/11131) - 8h 53m
 - [The Isle of Paramounts: Reborn into a Slow Life Among the Strongest in the World](https://ranobedb.org/series/13007) - 8h 19m
@@ -587,7 +587,7 @@ Tags with at least two series, most-read first.
 - [Loner Life in Another World](https://ranobedb.org/series/7643) - 4h 5m
 - [The Poison King: Now that I've Gained Ultimate Power, the Bewitching Beauties in My Harem Can't Get Enough of Me](https://ranobedb.org/series/15011) - 3h 55m
 
-### [romance](https://ranobedb.org/series?tagsInclude=11) (genre) - 10 series, 99h 9m
+### [romance](https://ranobedb.org/series?tagsInclude=11) (genre) - 10 series, 101h 12m
 
 - [An Introvert's Hookup Hiccups: This Gyaru Is Head Over Heels for Me!](https://ranobedb.org/series/12984) - 26h 32m
 - [Magical Explorer: Reborn as a Side Character in a Fantasy Dating Sim](https://ranobedb.org/series/10289) - 17h 29m
@@ -595,30 +595,30 @@ Tags with at least two series, most-read first.
 - [Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!](https://ranobedb.org/series/9708) - 11h 55m
 - [The Hero and the Sage, Reincarnated and Engaged](https://ranobedb.org/series/13447) - 11h 1m
 - [Easygoing Territory Defense by the Optimistic Lord: Production Magic Turns a Nameless Village into the Strongest Fortified City](https://ranobedb.org/series/12647) - 6h 32m
-- [The Angel Next Door Spoils Me Rotten](https://ranobedb.org/series/9601) - 3h 40m
+- [The Angel Next Door Spoils Me Rotten](https://ranobedb.org/series/9601) - 5h 42m
 - [The Magical Revolution of the Reincarnated Princess and the Genius Young Lady](https://ranobedb.org/series/10484) - 3h 25m
 - [Welcome to Japan, Ms. Elf!](https://ranobedb.org/series/8473) - 2h 0m
 - [Chillin' in Another World with Level 2 Super Cheat Powers](https://ranobedb.org/series/6363) - 1h 23m
 
-### [game elements](https://ranobedb.org/series?tagsInclude=60) (tag) - 9 series, 122h 12m
+### [game elements](https://ranobedb.org/series?tagsInclude=60) (tag) - 9 series, 127h 12m
 
-- [To Another World... with Land Mines!](https://ranobedb.org/series/9208) - 36h 14m
+- [To Another World... with Land Mines!](https://ranobedb.org/series/9208) - 39h 53m
 - [Now I'm a Demon Lord! Happily Ever After with Monster Girls in My Dungeon](https://ranobedb.org/series/7422) - 30h 25m
 - [Isekai Walking](https://ranobedb.org/series/13370) - 16h 29m
 - [Magic Stone Gourmet: Eating Magical Power Made Me The Strongest](https://ranobedb.org/series/8783) - 15h 8m
+- [Survival in Another World with My Mistress!](https://ranobedb.org/series/9569) - 10h 37m
 - [From Villainess to Healer](https://ranobedb.org/series/13419) - 9h 59m
-- [Survival in Another World with My Mistress!](https://ranobedb.org/series/9569) - 9h 15m
 - [Making Magic: The Sweet Life of a Witch Who Knows an Infinite MP Loophole](https://ranobedb.org/series/10375) - 1h 45m
 - [Dagashi-ya Yahagi: Setting Up a Sweets Shop in Another World](https://ranobedb.org/series/13708) - 1h 29m
 - [Chillin' in Another World with Level 2 Super Cheat Powers](https://ranobedb.org/series/6363) - 1h 23m
 
-### [nobility](https://ranobedb.org/series?tagsInclude=96) (tag) - 7 series, 71h 58m
+### [nobility](https://ranobedb.org/series?tagsInclude=96) (tag) - 7 series, 73h 2m
 
 - [The Diary of a Middle-Aged Sage's Carefree Life in Another World](https://ranobedb.org/series/5997) - 35h 50m
 - [Nia Liston: The Merciless Maiden](https://ranobedb.org/series/14006) - 10h 7m
 - [I'm a Noble on the Brink of Ruin, So I Might as Well Try Mastering Magic](https://ranobedb.org/series/10694) - 9h 6m
 - [Looks like a Job for a Maid! The Tales of a Dismissed Supermaid](https://ranobedb.org/series/13712) - 9h 5m
-- [The Amazing Village Creator: Slow Living with the Village Building Cheat Skill](https://ranobedb.org/series/11782) - 4h 23m
+- [The Amazing Village Creator: Slow Living with the Village Building Cheat Skill](https://ranobedb.org/series/11782) - 5h 28m
 - [A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires](https://ranobedb.org/series/13495) - 1h 51m
 - [The Fearsome Witch Teaches in Another World](https://ranobedb.org/series/12606) - 1h 32m
 
@@ -649,27 +649,27 @@ Tags with at least two series, most-read first.
 - [Dagashi-ya Yahagi: Setting Up a Sweets Shop in Another World](https://ranobedb.org/series/13708) - 1h 29m
 - [Fired? But I Maintain All the Software!](https://ranobedb.org/series/12127) - 1h 28m
 
-### [fantasy world](https://ranobedb.org/series?tagsInclude=53) (tag) - 6 series, 72h 10m
+### [fantasy world](https://ranobedb.org/series?tagsInclude=53) (tag) - 6 series, 75h 49m
 
-- [To Another World... with Land Mines!](https://ranobedb.org/series/9208) - 36h 14m
+- [To Another World... with Land Mines!](https://ranobedb.org/series/9208) - 39h 53m
 - [Isekai Walking](https://ranobedb.org/series/13370) - 16h 29m
 - [Flung into a New World? Time to Lift the 200-Year Curse!](https://ranobedb.org/series/10470) - 10h 38m
 - [My Quiet Blacksmith Life in Another World](https://ranobedb.org/series/10386) - 5h 27m
 - [A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires](https://ranobedb.org/series/13495) - 1h 51m
 - [Dagashi-ya Yahagi: Setting Up a Sweets Shop in Another World](https://ranobedb.org/series/13708) - 1h 29m
 
-### [overpowered](https://ranobedb.org/series?tagsInclude=104) (tag) - 5 series, 71h 24m
+### [overpowered](https://ranobedb.org/series?tagsInclude=104) (tag) - 5 series, 72h 28m
 
 - [Now I'm a Demon Lord! Happily Ever After with Monster Girls in My Dungeon](https://ranobedb.org/series/7422) - 30h 25m
 - [Demon Lord, Retry!](https://ranobedb.org/series/8702) - 19h 58m
 - [EXP Is Golden](https://ranobedb.org/series/14414) - 14h 51m
-- [The Amazing Village Creator: Slow Living with the Village Building Cheat Skill](https://ranobedb.org/series/11782) - 4h 23m
+- [The Amazing Village Creator: Slow Living with the Village Building Cheat Skill](https://ranobedb.org/series/11782) - 5h 28m
 - [Making Magic: The Sweet Life of a Witch Who Knows an Infinite MP Loophole](https://ranobedb.org/series/10375) - 1h 45m
 
-### [monster girls](https://ranobedb.org/series?tagsInclude=92) (tag) - 5 series, 58h 18m
+### [monster girls](https://ranobedb.org/series?tagsInclude=92) (tag) - 5 series, 59h 40m
 
 - [Now I'm a Demon Lord! Happily Ever After with Monster Girls in My Dungeon](https://ranobedb.org/series/7422) - 30h 25m
-- [Survival in Another World with My Mistress!](https://ranobedb.org/series/9569) - 9h 15m
+- [Survival in Another World with My Mistress!](https://ranobedb.org/series/9569) - 10h 37m
 - [The Isle of Paramounts: Reborn into a Slow Life Among the Strongest in the World](https://ranobedb.org/series/13007) - 8h 19m
 - [The Brilliant Healer's New Life in the Shadows](https://ranobedb.org/series/12697) - 6h 26m
 - [So I'm a Spider, So What?](https://ranobedb.org/series/5180) - 3h 50m
@@ -690,19 +690,19 @@ Tags with at least two series, most-read first.
 - [Dagashi-ya Yahagi: Setting Up a Sweets Shop in Another World](https://ranobedb.org/series/13708) - 1h 29m
 - [RVing My Way into Exile with My Beloved Cat: This Villainess Is Trippin'](https://ranobedb.org/series/15419) - 1h 7m
 
-### [elf](https://ranobedb.org/series?tagsInclude=47) (tag) - 5 series, 31h 11m
+### [elf](https://ranobedb.org/series?tagsInclude=47) (tag) - 5 series, 32h 33m
 
 - [Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!](https://ranobedb.org/series/9708) - 11h 55m
-- [Survival in Another World with My Mistress!](https://ranobedb.org/series/9569) - 9h 15m
+- [Survival in Another World with My Mistress!](https://ranobedb.org/series/9569) - 10h 37m
 - [The Brilliant Healer's New Life in the Shadows](https://ranobedb.org/series/12697) - 6h 26m
 - [Welcome to Japan, Ms. Elf!](https://ranobedb.org/series/8473) - 2h 0m
 - [The Fearsome Witch Teaches in Another World](https://ranobedb.org/series/12606) - 1h 32m
 
-### [slow life](https://ranobedb.org/series?tagsInclude=121) (tag) - 4 series, 75h 30m
+### [slow life](https://ranobedb.org/series?tagsInclude=121) (tag) - 4 series, 77h 11m
 
 - [Now I'm a Demon Lord! Happily Ever After with Monster Girls in My Dungeon](https://ranobedb.org/series/7422) - 30h 25m
 - [The Water Magician](https://ranobedb.org/series/11957) - 21h 37m
-- [Peddler in Another World: I Can Go Back to My World Whenever I Want!](https://ranobedb.org/series/10782) - 16h 52m
+- [Peddler in Another World: I Can Go Back to My World Whenever I Want!](https://ranobedb.org/series/10782) - 18h 33m
 - [Long Story Short, I'm Living in the Mountains](https://ranobedb.org/series/14268) - 6h 35m
 
 ### [rpg](https://ranobedb.org/series?tagsInclude=117) (tag) - 4 series, 63h 59m
@@ -712,19 +712,19 @@ Tags with at least two series, most-read first.
 - [EXP Is Golden](https://ranobedb.org/series/14414) - 14h 51m
 - [Chillin' in Another World with Level 2 Super Cheat Powers](https://ranobedb.org/series/6363) - 1h 23m
 
+### [survival](https://ranobedb.org/series?tagsInclude=127) (tag) - 4 series, 63h 14m
+
+- [To Another World... with Land Mines!](https://ranobedb.org/series/9208) - 39h 53m
+- [Flung into a New World? Time to Lift the 200-Year Curse!](https://ranobedb.org/series/10470) - 10h 38m
+- [The Isle of Paramounts: Reborn into a Slow Life Among the Strongest in the World](https://ranobedb.org/series/13007) - 8h 19m
+- [The Accursed Chef and His Pair of Furry Foodies](https://ranobedb.org/series/16806) - 4h 23m
+
 ### [gamer protagonist](https://ranobedb.org/series?tagsInclude=61) (tag) - 4 series, 61h 48m
 
 - [The Diary of a Middle-Aged Sage's Carefree Life in Another World](https://ranobedb.org/series/5997) - 35h 50m
 - [EXP Is Golden](https://ranobedb.org/series/14414) - 14h 51m
 - [From Villainess to Healer](https://ranobedb.org/series/13419) - 9h 59m
 - [RVing My Way into Exile with My Beloved Cat: This Villainess Is Trippin'](https://ranobedb.org/series/15419) - 1h 7m
-
-### [survival](https://ranobedb.org/series?tagsInclude=127) (tag) - 4 series, 59h 35m
-
-- [To Another World... with Land Mines!](https://ranobedb.org/series/9208) - 36h 14m
-- [Flung into a New World? Time to Lift the 200-Year Curse!](https://ranobedb.org/series/10470) - 10h 38m
-- [The Isle of Paramounts: Reborn into a Slow Life Among the Strongest in the World](https://ranobedb.org/series/13007) - 8h 19m
-- [The Accursed Chef and His Pair of Furry Foodies](https://ranobedb.org/series/16806) - 4h 23m
 
 ### [sci-fi](https://ranobedb.org/series?tagsInclude=12) (genre) - 4 series, 47h 23m
 
@@ -733,19 +733,19 @@ Tags with at least two series, most-read first.
 - [I'm the Evil Lord of an Intergalactic Empire!](https://ranobedb.org/series/11131) - 8h 53m
 - [Bofuri: I Don't Want to Get Hurt, so I'll Max Out My Defense.](https://ranobedb.org/series/7247) - 4h 4m
 
+### [video game related](https://ranobedb.org/series?tagsInclude=135) (tag) - 4 series, 38h 4m
+
+- [Magical Explorer: Reborn as a Side Character in a Fantasy Dating Sim](https://ranobedb.org/series/10289) - 17h 29m
+- [Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!](https://ranobedb.org/series/9708) - 11h 55m
+- [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](https://ranobedb.org/series/14258) - 4h 48m
+- [So I'm a Spider, So What?](https://ranobedb.org/series/5180) - 3h 50m
+
 ### [strong female lead](https://ranobedb.org/series?tagsInclude=125) (tag) - 4 series, 36h 49m
 
 - [EXP Is Golden](https://ranobedb.org/series/14414) - 14h 51m
 - [Nia Liston: The Merciless Maiden](https://ranobedb.org/series/14006) - 10h 7m
 - [From Villainess to Healer](https://ranobedb.org/series/13419) - 9h 59m
 - [A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires](https://ranobedb.org/series/13495) - 1h 51m
-
-### [video game related](https://ranobedb.org/series?tagsInclude=135) (tag) - 4 series, 35h 36m
-
-- [Magical Explorer: Reborn as a Side Character in a Fantasy Dating Sim](https://ranobedb.org/series/10289) - 17h 29m
-- [Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!](https://ranobedb.org/series/9708) - 11h 55m
-- [So I'm a Spider, So What?](https://ranobedb.org/series/5180) - 3h 50m
-- [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](https://ranobedb.org/series/14258) - 2h 21m
 
 ### [monster taming](https://ranobedb.org/series?tagsInclude=93) (tag) - 4 series, 27h 41m
 
@@ -778,6 +778,12 @@ Tags with at least two series, most-read first.
 - [Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!](https://ranobedb.org/series/9708) - 11h 55m
 - [I'm the Evil Lord of an Intergalactic Empire!](https://ranobedb.org/series/11131) - 8h 53m
 
+### [supernatural](https://ranobedb.org/series?tagsInclude=14) (genre) - 3 series, 24h 20m
+
+- [Witch and Mercenary](https://ranobedb.org/series/14951) - 12h 45m
+- [The Devil Princess](https://ranobedb.org/series/13673) - 9h 21m
+- [Kusunoki's Garden of Gods](https://ranobedb.org/series/12813) - 2h 13m
+
 ### [sword and sorcery](https://ranobedb.org/series?tagsInclude=128) (tag) - 3 series, 23h 9m
 
 - [EXP Is Golden](https://ranobedb.org/series/14414) - 14h 51m
@@ -790,11 +796,11 @@ Tags with at least two series, most-read first.
 - [The Invincible Little Lady](https://ranobedb.org/series/7127) - 4h 6m
 - [The Fearsome Witch Teaches in Another World](https://ranobedb.org/series/12606) - 1h 32m
 
-### [supernatural](https://ranobedb.org/series?tagsInclude=14) (genre) - 3 series, 22h 35m
+### [witch](https://ranobedb.org/series?tagsInclude=142) (tag) - 3 series, 19h 3m
 
-- [Witch and Mercenary](https://ranobedb.org/series/14951) - 11h 0m
-- [The Devil Princess](https://ranobedb.org/series/13673) - 9h 21m
-- [Kusunoki's Garden of Gods](https://ranobedb.org/series/12813) - 2h 13m
+- [Witch and Mercenary](https://ranobedb.org/series/14951) - 12h 45m
+- [The Tiny Witch from the Deep Woods](https://ranobedb.org/series/15046) - 4h 32m
+- [Making Magic: The Sweet Life of a Witch Who Knows an Infinite MP Loophole](https://ranobedb.org/series/10375) - 1h 45m
 
 ### [otome game](https://ranobedb.org/series?tagsInclude=103) (tag) - 3 series, 17h 58m
 
@@ -802,16 +808,10 @@ Tags with at least two series, most-read first.
 - [Heroine? Saint? No, I'm an All-Works Maid (And Proud of It)!](https://ranobedb.org/series/10676) - 6h 52m
 - [RVing My Way into Exile with My Beloved Cat: This Villainess Is Trippin'](https://ranobedb.org/series/15419) - 1h 7m
 
-### [witch](https://ranobedb.org/series?tagsInclude=142) (tag) - 3 series, 17h 18m
-
-- [Witch and Mercenary](https://ranobedb.org/series/14951) - 11h 0m
-- [The Tiny Witch from the Deep Woods](https://ranobedb.org/series/15046) - 4h 32m
-- [Making Magic: The Sweet Life of a Witch Who Knows an Infinite MP Loophole](https://ranobedb.org/series/10375) - 1h 45m
-
-### [shoujo](https://ranobedb.org/series?tagsInclude=18) (demographic) - 3 series, 13h 26m
+### [shoujo](https://ranobedb.org/series?tagsInclude=18) (demographic) - 3 series, 16h 57m
 
 - [The Devil Princess](https://ranobedb.org/series/13673) - 9h 21m
-- [The Tale of a Little Alchemist Blessed by the Spirits](https://ranobedb.org/series/11893) - 2h 37m
+- [The Tale of a Little Alchemist Blessed by the Spirits](https://ranobedb.org/series/11893) - 6h 8m
 - [Fluffy Café in Another World](https://ranobedb.org/series/11019) - 1h 27m
 
 ### [drama](https://ranobedb.org/series?tagsInclude=5) (genre) - 3 series, 8h 45m
@@ -841,15 +841,15 @@ Tags with at least two series, most-read first.
 - [Now I'm a Demon Lord! Happily Ever After with Monster Girls in My Dungeon](https://ranobedb.org/series/7422) - 30h 25m
 - [Loner Life in Another World](https://ranobedb.org/series/7643) - 4h 5m
 
+### [high school](https://ranobedb.org/series?tagsInclude=68) (tag) - 2 series, 32h 14m
+
+- [An Introvert's Hookup Hiccups: This Gyaru Is Head Over Heels for Me!](https://ranobedb.org/series/12984) - 26h 32m
+- [The Angel Next Door Spoils Me Rotten](https://ranobedb.org/series/9601) - 5h 42m
+
 ### [vrmmo](https://ranobedb.org/series?tagsInclude=139) (tag) - 2 series, 31h 23m
 
 - [Dimension Wave](https://ranobedb.org/series/10337) - 16h 32m
 - [EXP Is Golden](https://ranobedb.org/series/14414) - 14h 51m
-
-### [high school](https://ranobedb.org/series?tagsInclude=68) (tag) - 2 series, 30h 12m
-
-- [An Introvert's Hookup Hiccups: This Gyaru Is Head Over Heels for Me!](https://ranobedb.org/series/12984) - 26h 32m
-- [The Angel Next Door Spoils Me Rotten](https://ranobedb.org/series/9601) - 3h 40m
 
 ### [multiple pov](https://ranobedb.org/series?tagsInclude=95) (tag) - 2 series, 23h 9m
 

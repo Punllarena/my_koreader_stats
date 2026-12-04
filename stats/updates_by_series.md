@@ -1,4 +1,4 @@
-# Volume Updates by Series (2026-11-17)
+# Volume Updates by Series (2026-12-04)
 
 Volumes newer than what you've read, per RanobeDB (en releases).
 
@@ -14,25 +14,19 @@ Volumes newer than what you've read, per RanobeDB (en releases).
 - [Magical Explorer: Reborn as a Side Character in a Fantasy Dating Sim](#magical-explorer-reborn-as-a-side-character-in-a-fantasy-dating-sim)
 - [The Tiny Witch from the Deep Woods](#the-tiny-witch-from-the-deep-woods)
 - [I'm a Noble on the Brink of Ruin, So I Might as Well Try Mastering Magic](#im-a-noble-on-the-brink-of-ruin-so-i-might-as-well-try-mastering-magic)
-- [To Another World... with Land Mines!](#to-another-world-with-land-mines)
-- [The Tale of a Little Alchemist Blessed by the Spirits](#the-tale-of-a-little-alchemist-blessed-by-the-spirits)
 - [The Hero and the Sage, Reincarnated and Engaged](#the-hero-and-the-sage-reincarnated-and-engaged)
-- [The Angel Next Door Spoils Me Rotten](#the-angel-next-door-spoils-me-rotten)
 - [Fired? But I Maintain All the Software!](#fired-but-i-maintain-all-the-software)
 - [Flung into a New World? Time to Lift the 200-Year Curse!](#flung-into-a-new-world-time-to-lift-the-200-year-curse)
 - [The Invincible Little Lady](#the-invincible-little-lady)
 - [Secrets of the Silent Witch](#secrets-of-the-silent-witch)
 - [The Poison King: Now that I've Gained Ultimate Power, the Bewitching Beauties in My Harem Can't Get Enough of Me](#the-poison-king-now-that-ive-gained-ultimate-power-the-bewitching-beauties-in-my-harem-cant-get-enough-of-me)
 - [How I Became King by Eating Monsters](#how-i-became-king-by-eating-monsters)
-- [Peddler in Another World: I Can Go Back to My World Whenever I Want!](#peddler-in-another-world-i-can-go-back-to-my-world-whenever-i-want)
-- [Witch and Mercenary](#witch-and-mercenary)
-- [The Amazing Village Creator: Slow Living with the Village Building Cheat Skill](#the-amazing-village-creator-slow-living-with-the-village-building-cheat-skill)
 - [Bofuri: I Don't Want to Get Hurt, so I'll Max Out My Defense.](#bofuri-i-dont-want-to-get-hurt-so-ill-max-out-my-defense)
 - [Witches Can't Be Collared](#witches-cant-be-collared)
 - [Fluffy Café in Another World](#fluffy-café-in-another-world)
-- [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](#the-worlds-strongest-witch-im-starting-my-free-life-in-a-world-where-only-i-can-see-the-online-strategy-guide)
 - [Didn't I Say to Make My Abilities Average in the Next Life?!](#didnt-i-say-to-make-my-abilities-average-in-the-next-life)
 - [Isekai Walking](#isekai-walking)
+- [To Another World... with Land Mines!](#to-another-world-with-land-mines)
 - [Nia Liston: The Merciless Maiden](#nia-liston-the-merciless-maiden)
 - [I've Been Killing Slimes for 300 Years and Maxed Out My Level](#ive-been-killing-slimes-for-300-years-and-maxed-out-my-level)
 - [She Professed Herself Pupil of the Wise Man](#she-professed-herself-pupil-of-the-wise-man)
@@ -42,6 +36,7 @@ Volumes newer than what you've read, per RanobeDB (en releases).
 - [Looks like a Job for a Maid! The Tales of a Dismissed Supermaid](#looks-like-a-job-for-a-maid-the-tales-of-a-dismissed-supermaid)
 - [Making Magic: The Sweet Life of a Witch Who Knows an Infinite MP Loophole](#making-magic-the-sweet-life-of-a-witch-who-knows-an-infinite-mp-loophole)
 - [The Isle of Paramounts: Reborn into a Slow Life Among the Strongest in the World](#the-isle-of-paramounts-reborn-into-a-slow-life-among-the-strongest-in-the-world)
+- [The Amazing Village Creator: Slow Living with the Village Building Cheat Skill](#the-amazing-village-creator-slow-living-with-the-village-building-cheat-skill)
 - [EXP Is Golden](#exp-is-golden)
 - [The Water Magician](#the-water-magician)
 - [Easygoing Territory Defense by the Optimistic Lord: Production Magic Turns a Nameless Village into the Strongest Fortified City](#easygoing-territory-defense-by-the-optimistic-lord-production-magic-turns-a-nameless-village-into-the-strongest-fortified-city)
@@ -49,14 +44,19 @@ Volumes newer than what you've read, per RanobeDB (en releases).
 - [Kunon the Sorcerer Can See](#kunon-the-sorcerer-can-see)
 - [The Devil Princess](#the-devil-princess)
 - [The Magical Revolution of the Reincarnated Princess and the Genius Young Lady](#the-magical-revolution-of-the-reincarnated-princess-and-the-genius-young-lady)
+- [The Tale of a Little Alchemist Blessed by the Spirits](#the-tale-of-a-little-alchemist-blessed-by-the-spirits)
 - [I'm the Evil Lord of an Intergalactic Empire!](#im-the-evil-lord-of-an-intergalactic-empire)
+- [Witch and Mercenary](#witch-and-mercenary)
 - [A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires](#a-livid-ladys-guide-to-getting-even-how-i-crushed-my-homeland-with-my-mighty-grimoires)
 - [An Introvert's Hookup Hiccups: This Gyaru Is Head Over Heels for Me!](#an-introverts-hookup-hiccups-this-gyaru-is-head-over-heels-for-me)
 - [Before the Tutorial Starts: A Few Things I Can Do to Keep the Bosses Alive](#before-the-tutorial-starts-a-few-things-i-can-do-to-keep-the-bosses-alive)
 - [Heir to a Monstermancer](#heir-to-a-monstermancer)
 - [I Shall Survive Using Potions!](#i-shall-survive-using-potions)
 - [My Quiet Blacksmith Life in Another World](#my-quiet-blacksmith-life-in-another-world)
+- [Peddler in Another World: I Can Go Back to My World Whenever I Want!](#peddler-in-another-world-i-can-go-back-to-my-world-whenever-i-want)
 - [Survival in Another World with My Mistress!](#survival-in-another-world-with-my-mistress)
+- [The Angel Next Door Spoils Me Rotten](#the-angel-next-door-spoils-me-rotten)
+- [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](#the-worlds-strongest-witch-im-starting-my-free-life-in-a-world-where-only-i-can-see-the-online-strategy-guide)
 - [Welcome to Japan, Ms. Elf!](#welcome-to-japan-ms-elf)
 - [Not found on RanobeDB](#not-found-on-ranobedb)
 
@@ -153,32 +153,10 @@ Volumes newer than what you've read, per RanobeDB (en releases).
 - Volume 10 - 2026-06-29
 - Volume 11 - 2026-09-08
 
-## [To Another World... with Land Mines!](https://ranobedb.org/series/9208)
-
-- Volume 13 - 2026-06-22
-- Volume 14 - 2026-12-01
-- 異世界転移、地雷付き。15 - TBA
-
-## [The Tale of a Little Alchemist Blessed by the Spirits](https://ranobedb.org/series/11893)
-
-- Vol. 3 - 2026-07-16
-- Vol. 4 - 2026-10-29
-- Vol. 5 - 2027-04-13
-- 王都の外れの錬金術師 6 ~ハズレ職業だったので、のんびりお店経営します~ - TBA
-
 ## [The Hero and the Sage, Reincarnated and Engaged](https://ranobedb.org/series/13447)
 
 - Volume 7 - 2026-07-20
 - 英雄と賢者の転生婚 8〜かつての好敵手と婚約して最強夫婦になりました〜 - TBA
-
-## [The Angel Next Door Spoils Me Rotten](https://ranobedb.org/series/9601)
-
-- Vol. 10 - 2026-08-11
-- お隣の天使様にいつの間にか駄目人間にされていた件11 - TBA
-- お隣の天使様にいつの間にか駄目人間にされていた件11.5 - TBA
-- お隣の天使様にいつの間にか駄目人間にされていた件12 - TBA
-- お隣の天使様にいつの間にか駄目人間にされていた件 special book - TBA
-- お隣の天使様にいつの間にか駄目人間にされていた件13 - TBA
 
 ## [Fired? But I Maintain All the Software!](https://ranobedb.org/series/12127)
 
@@ -221,25 +199,6 @@ Volumes newer than what you've read, per RanobeDB (en releases).
 - Vol.6 - 2026-09-30
 - モンスターの肉を食っていたら王位に就いた件 7 - TBA
 
-## [Peddler in Another World: I Can Go Back to My World Whenever I Want!](https://ranobedb.org/series/10782)
-
-- Volume 13 - 2026-10-07
-- いつでも自宅に帰れる俺は、異世界で行商人をはじめました14 - TBA
-
-## [Witch and Mercenary](https://ranobedb.org/series/14951)
-
-- Vol. 7 - 2026-10-08
-- Vol. 8 - 2027-06-01
-
-## [The Amazing Village Creator: Slow Living with the Village Building Cheat Skill](https://ranobedb.org/series/11782)
-
-- Volume 5 - 2026-10-12
-- Volume 6 - 2027-01-29
-- 万能「村づくり」チートでお手軽スローライフ ~村ですが何か?~ 7巻 - TBA
-- 万能「村づくり」チートでお手軽スローライフ 〜村ですが何か?〜 8巻 - TBA
-- 万能「村づくり」チートでお手軽スローライフ 〜村ですが何か?〜 9巻 - TBA
-- 万能「村づくり」チートでお手軽スローライフ 〜村ですが何か?〜 10巻 - TBA
-
 ## [Bofuri: I Don't Want to Get Hurt, so I'll Max Out My Defense.](https://ranobedb.org/series/7247)
 
 - Vol. 18 - 2026-10-13
@@ -258,13 +217,6 @@ Volumes newer than what you've read, per RanobeDB (en releases).
 - Vol. 2 - 2026-10-15
 - Vol. 3 - 2027-02-04
 
-## [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](https://ranobedb.org/series/14258)
-
-- The World's Strongest Witch, Vol. 3: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide - 2026-11-10
-- 世界最強の魔女、始めました 〜私だけ『攻略サイト』を見れる世界で自由に生きます〜 4巻 - TBA
-- 世界最強の魔女、始めました 〜私だけ『攻略サイト』を見れる世界で自由に生きます〜 5巻 - TBA
-- 世界最強の魔女、始めました 〜私だけ『攻略サイト』を見れる世界で自由に生きます〜 6巻 - TBA
-
 ## [Didn't I Say to Make My Abilities Average in the Next Life?!](https://ranobedb.org/series/5611)
 
 - Vol. 21 - 2026-11-24
@@ -278,6 +230,11 @@ Volumes newer than what you've read, per RanobeDB (en releases).
 - 異世界ウォーキング 12 〜氷の国ノア編〜 - TBA
 - 異世界ウォーキング 13 〜魔物の国ハイカル編〜 - TBA
 - 異世界ウォーキング 14 〜ボースハイル帝国編〜 - TBA
+
+## [To Another World... with Land Mines!](https://ranobedb.org/series/9208)
+
+- Volume 14 - 2026-12-01
+- 異世界転移、地雷付き。15 - TBA
 
 ## [Nia Liston: The Merciless Maiden](https://ranobedb.org/series/14006)
 
@@ -352,6 +309,14 @@ Volumes newer than what you've read, per RanobeDB (en releases).
 - 転生したら最強種たちが住まう島でした。この島でスローライフを楽しみます 9巻 - TBA
 - 転生したら最強種たちが住まう島でした。この島でスローライフを楽しみます 10巻 - TBA
 
+## [The Amazing Village Creator: Slow Living with the Village Building Cheat Skill](https://ranobedb.org/series/11782)
+
+- Volume 6 - 2027-01-29
+- 万能「村づくり」チートでお手軽スローライフ ~村ですが何か?~ 7巻 - TBA
+- 万能「村づくり」チートでお手軽スローライフ 〜村ですが何か?〜 8巻 - TBA
+- 万能「村づくり」チートでお手軽スローライフ 〜村ですが何か?〜 9巻 - TBA
+- 万能「村づくり」チートでお手軽スローライフ 〜村ですが何か?〜 10巻 - TBA
+
 ## [EXP Is Golden](https://ranobedb.org/series/14414)
 
 - Volume 6 - 2027-02-10
@@ -405,9 +370,18 @@ Volumes newer than what you've read, per RanobeDB (en releases).
 - 転生王女と天才令嬢の魔法革命12 - TBA
 - 転生王女と天才令嬢の魔法革命13 - TBA
 
+## [The Tale of a Little Alchemist Blessed by the Spirits](https://ranobedb.org/series/11893)
+
+- Vol. 5 - 2027-04-13
+- 王都の外れの錬金術師 6 ~ハズレ職業だったので、のんびりお店経営します~ - TBA
+
 ## [I'm the Evil Lord of an Intergalactic Empire!](https://ranobedb.org/series/11131)
 
 - Vol. 12 - 2027-05-18
+
+## [Witch and Mercenary](https://ranobedb.org/series/14951)
+
+- Vol. 8 - 2027-06-01
 
 ## [A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires](https://ranobedb.org/series/13495)
 
@@ -436,9 +410,27 @@ Volumes newer than what you've read, per RanobeDB (en releases).
 - 鍛冶屋ではじめる異世界スローライフ 13 - TBA
 - 鍛冶屋ではじめる異世界スローライフ 14 - TBA
 
+## [Peddler in Another World: I Can Go Back to My World Whenever I Want!](https://ranobedb.org/series/10782)
+
+- いつでも自宅に帰れる俺は、異世界で行商人をはじめました14 - TBA
+
 ## [Survival in Another World with My Mistress!](https://ranobedb.org/series/9569)
 
 - ご主人様とゆく異世界サバイバル! 11 - TBA
+
+## [The Angel Next Door Spoils Me Rotten](https://ranobedb.org/series/9601)
+
+- お隣の天使様にいつの間にか駄目人間にされていた件11 - TBA
+- お隣の天使様にいつの間にか駄目人間にされていた件11.5 - TBA
+- お隣の天使様にいつの間にか駄目人間にされていた件12 - TBA
+- お隣の天使様にいつの間にか駄目人間にされていた件 special book - TBA
+- お隣の天使様にいつの間にか駄目人間にされていた件13 - TBA
+
+## [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](https://ranobedb.org/series/14258)
+
+- 世界最強の魔女、始めました 〜私だけ『攻略サイト』を見れる世界で自由に生きます〜 4巻 - TBA
+- 世界最強の魔女、始めました 〜私だけ『攻略サイト』を見れる世界で自由に生きます〜 5巻 - TBA
+- 世界最強の魔女、始めました 〜私だけ『攻略サイト』を見れる世界で自由に生きます〜 6巻 - TBA
 
 ## [Welcome to Japan, Ms. Elf!](https://ranobedb.org/series/8473)
 

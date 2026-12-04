@@ -1,4 +1,4 @@
-# Recommendations (2026-11-19)
+# Recommendations (2026-12-04)
 
 Series with English releases that you haven't read, ranked by how much their tags, authors and artists match what you read (rare tags count more). Small bonuses for a good rating and for few readers stalling or dropping it. Picked from 132 candidates on RanobeDB.
 
@@ -9,7 +9,7 @@ Series with English releases that you haven't read, ranked by how much their tag
 
 ## New and upcoming
 
-Best matches with an English volume dated between 2026-07-22 and 2027-02-17.
+Best matches with an English volume dated between 2026-08-06 and 2027-03-04.
 
 1. [Reincarnated as a Sword](https://ranobedb.org/series/5853) - score 0.83
    - Rating 8.1 (18 votes), 21 volumes (21 in English), ongoing
@@ -25,82 +25,82 @@ Best matches with an English volume dated between 2026-07-22 and 2027-02-17.
    - Volumes: Vol. 30 (2026-12-08)
    - Shared tags: [comedy](https://ranobedb.org/series?tagsInclude=4), [isekai](https://ranobedb.org/series?tagsInclude=73), [adventure](https://ranobedb.org/series?tagsInclude=2), [manga tie-in](https://ranobedb.org/series?tagsInclude=145), [fantasy](https://ranobedb.org/series?tagsInclude=7), [action](https://ranobedb.org/series?tagsInclude=1)
 
-3. [The Reincarnated Mastermind: Sundering Fate with Magic Swords](https://ranobedb.org/series/13833) - score 0.64
+3. [The Reincarnated Mastermind: Sundering Fate with Magic Swords](https://ranobedb.org/series/13833) - score 0.65
    - Rating 8.0 (5 votes), 8 volumes (3 in English), ongoing
    - Readers: 27 reading or finished, 7% stalled or dropped
    - Volumes: Volume 2 (2026-09-18), Volume 3 (2027-01-27)
    - Shared tags: [game elements](https://ranobedb.org/series?tagsInclude=60), [reincarnation](https://ranobedb.org/series?tagsInclude=112), [magic](https://ranobedb.org/series?tagsInclude=78), [isekai](https://ranobedb.org/series?tagsInclude=73), [adventure](https://ranobedb.org/series?tagsInclude=2), [manga tie-in](https://ranobedb.org/series?tagsInclude=145)
    - Author: [Yuuki Ryou](https://ranobedb.org/staff/7195) (you read 1 of their series)
 
-4. [Too Many Losing Heroines!](https://ranobedb.org/series/12417) - score 0.61
-   - Rating 8.9 (23 votes), 10 volumes (9 in English), ongoing
-   - Readers: 117 reading or finished, 7% stalled or dropped
-   - Volumes: Vol. 8 (2026-07-23)
-   - Shared tags: [comedy](https://ranobedb.org/series?tagsInclude=4), [manga tie-in](https://ranobedb.org/series?tagsInclude=145), [male protagonist](https://ranobedb.org/series?tagsInclude=82), [anime tie-in](https://ranobedb.org/series?tagsInclude=26), [romance](https://ranobedb.org/series?tagsInclude=11)
-
-5. [Playing Death Games to Put Food on the Table](https://ranobedb.org/series/14193) - score 0.61
+4. [Playing Death Games to Put Food on the Table](https://ranobedb.org/series/14193) - score 0.61
    - Rating 8.8 (11 votes), 10 volumes (6 in English), ongoing
    - Readers: 104 reading or finished, 4% stalled or dropped
    - Volumes: Vol. 6 (2026-09-08)
    - Shared tags: [adventure](https://ranobedb.org/series?tagsInclude=2), [female protagonist](https://ranobedb.org/series?tagsInclude=54), [manga tie-in](https://ranobedb.org/series?tagsInclude=145), [action](https://ranobedb.org/series?tagsInclude=1), [anime tie-in](https://ranobedb.org/series?tagsInclude=26)
 
-6. [Death March to the Parallel World Rhapsody](https://ranobedb.org/series/3464) - score 0.60
+5. [Death March to the Parallel World Rhapsody](https://ranobedb.org/series/3464) - score 0.60
    - Rating 8.0 (13 votes), 36 volumes (26 in English), ongoing
    - Readers: 72 reading or finished, 13% stalled or dropped
    - Volumes: Vol. 25 (2026-09-08), Vol. 26 (2027-01-12)
    - Shared tags: [game elements](https://ranobedb.org/series?tagsInclude=60), [op protagonist](https://ranobedb.org/series?tagsInclude=99), [comedy](https://ranobedb.org/series?tagsInclude=4), [isekai](https://ranobedb.org/series?tagsInclude=73), [adventure](https://ranobedb.org/series?tagsInclude=2), [harem](https://ranobedb.org/series?tagsInclude=65)
 
-7. [Unsung Epics of the Hero's Journey](https://ranobedb.org/series/17405) - score 0.57
+6. [Unsung Epics of the Hero's Journey](https://ranobedb.org/series/17405) - score 0.57
    - Rating 8.5 (2 votes), 2 volumes (2 in English), ongoing
    - Volumes: Volume 2 (2026-08-14)
    - Shared tags: [magic](https://ranobedb.org/series?tagsInclude=78), [adventure](https://ranobedb.org/series?tagsInclude=2), [female protagonist](https://ranobedb.org/series?tagsInclude=54), [manga tie-in](https://ranobedb.org/series?tagsInclude=145), [fantasy](https://ranobedb.org/series?tagsInclude=7)
 
-8. [Return of the Corpse King: Reining in My Cringe Secret Society](https://ranobedb.org/series/16892) - score 0.54
+7. [Return of the Corpse King: Reining in My Cringe Secret Society](https://ranobedb.org/series/16892) - score 0.54
    - Rating 9.0 (1 votes), 4 volumes (3 in English), ongoing
    - Readers: 26 reading or finished, 5% stalled or dropped
-   - Volumes: Volume 2 (2026-08-03), Volume 3 (2026-11-25)
+   - Volumes: Volume 3 (2026-11-25)
    - Shared tags: [op protagonist](https://ranobedb.org/series?tagsInclude=99), [demon lord](https://ranobedb.org/series?tagsInclude=41), [comedy](https://ranobedb.org/series?tagsInclude=4), [isekai](https://ranobedb.org/series?tagsInclude=73), [adventure](https://ranobedb.org/series?tagsInclude=2), [manga tie-in](https://ranobedb.org/series?tagsInclude=145)
 
-9. [The Otome Heroine's Fight for Survival](https://ranobedb.org/series/12160) - score 0.54
+8. [The Otome Heroine's Fight for Survival](https://ranobedb.org/series/12160) - score 0.54
    - Rating 8.7 (17 votes), 11 volumes (7 in English), ongoing
    - Readers: 73 reading or finished, 12% stalled or dropped
    - Volumes: Volume 7 (2027-01-29)
    - Shared tags: [game elements](https://ranobedb.org/series?tagsInclude=60), [survival](https://ranobedb.org/series?tagsInclude=127), [magic](https://ranobedb.org/series?tagsInclude=78), [isekai](https://ranobedb.org/series?tagsInclude=73), [female protagonist](https://ranobedb.org/series?tagsInclude=54), [strong female lead](https://ranobedb.org/series?tagsInclude=125)
    - Author: [Harunohi Biyori](https://ranobedb.org/staff/9308) (you read 1 of their series)
 
-10. [Genius in the Library: This Bookish Rookie Will Save the Day!](https://ranobedb.org/series/16394) - score 0.53
+9. [Genius in the Library: This Bookish Rookie Will Save the Day!](https://ranobedb.org/series/16394) - score 0.53
    - Rating 7.0 (2 votes), 5 volumes (2 in English), ongoing
    - Volumes: Volume 1 (2026-10-14), Volume 2 (2027-01-27)
    - Shared tags: [adventure](https://ranobedb.org/series?tagsInclude=2), [female protagonist](https://ranobedb.org/series?tagsInclude=54), [fantasy](https://ranobedb.org/series?tagsInclude=7)
    - Artist: [Hihara Yoh](https://ranobedb.org/staff/1798) (you read 3 of their series)
 
-11. [Black Summoner](https://ranobedb.org/series/5726) - score 0.51
+10. [Black Summoner](https://ranobedb.org/series/5726) - score 0.51
    - Rating 8.0 (12 votes), 23 volumes (23 in English), ongoing
    - Readers: 57 reading or finished, 15% stalled or dropped
    - Volumes: Volume 23 (2027-01-04)
    - Shared tags: [op protagonist](https://ranobedb.org/series?tagsInclude=99), [rpg](https://ranobedb.org/series?tagsInclude=117), [magic](https://ranobedb.org/series?tagsInclude=78), [comedy](https://ranobedb.org/series?tagsInclude=4), [isekai](https://ranobedb.org/series?tagsInclude=73), [adventure](https://ranobedb.org/series?tagsInclude=2)
 
-12. [Chronicles of an Aristocrat Reborn in Another World](https://ranobedb.org/series/6939) - score 0.49
+11. [Chronicles of an Aristocrat Reborn in Another World](https://ranobedb.org/series/6939) - score 0.49
    - Rating 6.2 (3 votes), 6 volumes (5 in English), unknown
    - Volumes: Vol. 3 (2026-08-13), Vol. 4 (2026-12-24)
    - Shared tags: [op protagonist](https://ranobedb.org/series?tagsInclude=99), [reincarnation](https://ranobedb.org/series?tagsInclude=112), [isekai](https://ranobedb.org/series?tagsInclude=73), [harem](https://ranobedb.org/series?tagsInclude=65), [manga tie-in](https://ranobedb.org/series?tagsInclude=145), [male protagonist](https://ranobedb.org/series?tagsInclude=82)
 
-13. [Is It Wrong to Try to Pick Up Girls in a Dungeon?](https://ranobedb.org/series/2643) - score 0.45
+12. [Is It Wrong to Try to Pick Up Girls in a Dungeon?](https://ranobedb.org/series/2643) - score 0.45
    - Rating 8.8 (20 votes), 21 volumes (21 in English), ongoing
    - Readers: 133 reading or finished, 14% stalled or dropped
    - Volumes: Vol. 20 (2026-08-11)
    - Shared tags: [magic](https://ranobedb.org/series?tagsInclude=78), [comedy](https://ranobedb.org/series?tagsInclude=4), [adventure](https://ranobedb.org/series?tagsInclude=2), [dungeon](https://ranobedb.org/series?tagsInclude=44), [manga tie-in](https://ranobedb.org/series?tagsInclude=145), [male protagonist](https://ranobedb.org/series?tagsInclude=82)
 
-14. ['Cause I'm Freedom!](https://ranobedb.org/series/19659) - score 0.44
+13. ['Cause I'm Freedom!](https://ranobedb.org/series/19659) - score 0.44
    - Rating not rated, 3 volumes (1 in English), ongoing
    - Volumes: Vol. 1 (2027-02-09)
    - Shared tags: [comedy](https://ranobedb.org/series?tagsInclude=4), [adventure](https://ranobedb.org/series?tagsInclude=2), [fantasy](https://ranobedb.org/series?tagsInclude=7), [action](https://ranobedb.org/series?tagsInclude=1)
 
-15. [There's No Freaking Way I'll be Your Lover! Unless…](https://ranobedb.org/series/10567) - score 0.44
-   - Rating 8.4 (18 votes), 8 volumes (8 in English), ongoing
-   - Readers: 86 reading or finished, 10% stalled or dropped
-   - Volumes: Vol. 8 (2026-07-23)
-   - Shared tags: [comedy](https://ranobedb.org/series?tagsInclude=4), [female protagonist](https://ranobedb.org/series?tagsInclude=54), [manga tie-in](https://ranobedb.org/series?tagsInclude=145), [slice of life](https://ranobedb.org/series?tagsInclude=13), [anime tie-in](https://ranobedb.org/series?tagsInclude=26), [romance](https://ranobedb.org/series?tagsInclude=11)
+14. [Notorious No More: The Villainess Enjoys Feigning Incompetence](https://ranobedb.org/series/15168) - score 0.43
+   - Rating 8.0 (4 votes), 5 volumes (4 in English), ongoing
+   - Readers: 26 reading or finished, 9% stalled or dropped
+   - Volumes: Volume 4 (2026-12-02)
+   - Shared tags: [monsters](https://ranobedb.org/series?tagsInclude=94), [reincarnation](https://ranobedb.org/series?tagsInclude=112), [nobility](https://ranobedb.org/series?tagsInclude=96), [comedy](https://ranobedb.org/series?tagsInclude=4), [isekai](https://ranobedb.org/series?tagsInclude=73), [female protagonist](https://ranobedb.org/series?tagsInclude=54)
+
+15. [The Villainess Speaks Not](https://ranobedb.org/series/16474) - score 0.42
+   - Rating 7.8 (6 votes), 6 volumes (3 in English), ongoing
+   - Readers: 30 reading or finished, 11% stalled or dropped
+   - Volumes: Volume 2 - The Black Pawn and the Summoned Heteromorphs (2026-08-12), Volume 3 (2026-12-28)
+   - Shared tags: [overpowered](https://ranobedb.org/series?tagsInclude=104), [reincarnation](https://ranobedb.org/series?tagsInclude=112), [survival](https://ranobedb.org/series?tagsInclude=127), [nobility](https://ranobedb.org/series?tagsInclude=96), [magic](https://ranobedb.org/series?tagsInclude=78), [isekai](https://ranobedb.org/series?tagsInclude=73)
 
 ## Top 30
 
@@ -121,7 +121,7 @@ Best matches with an English volume dated between 2026-07-22 and 2027-02-17.
    - Readers: 371 reading or finished, 6% stalled or dropped
    - Shared tags: [reincarnation](https://ranobedb.org/series?tagsInclude=112), [magic](https://ranobedb.org/series?tagsInclude=78), [isekai](https://ranobedb.org/series?tagsInclude=73), [adventure](https://ranobedb.org/series?tagsInclude=2), [harem](https://ranobedb.org/series?tagsInclude=65), [manga tie-in](https://ranobedb.org/series?tagsInclude=145)
 
-4. [The Reincarnated Mastermind: Sundering Fate with Magic Swords](https://ranobedb.org/series/13833) - score 0.64
+4. [The Reincarnated Mastermind: Sundering Fate with Magic Swords](https://ranobedb.org/series/13833) - score 0.65
    - Rating 8.0 (5 votes), 8 volumes (3 in English), ongoing
    - Readers: 27 reading or finished, 7% stalled or dropped
    - Shared tags: [game elements](https://ranobedb.org/series?tagsInclude=60), [reincarnation](https://ranobedb.org/series?tagsInclude=112), [magic](https://ranobedb.org/series?tagsInclude=78), [isekai](https://ranobedb.org/series?tagsInclude=73), [adventure](https://ranobedb.org/series?tagsInclude=2), [manga tie-in](https://ranobedb.org/series?tagsInclude=145)
@@ -142,7 +142,7 @@ Best matches with an English volume dated between 2026-07-22 and 2027-02-17.
    - Readers: 72 reading or finished, 13% stalled or dropped
    - Shared tags: [game elements](https://ranobedb.org/series?tagsInclude=60), [op protagonist](https://ranobedb.org/series?tagsInclude=99), [comedy](https://ranobedb.org/series?tagsInclude=4), [isekai](https://ranobedb.org/series?tagsInclude=73), [adventure](https://ranobedb.org/series?tagsInclude=2), [harem](https://ranobedb.org/series?tagsInclude=65)
 
-8. [That Time I Got Reincarnated as a Slime](https://ranobedb.org/series/3580) - score 0.59
+8. [That Time I Got Reincarnated as a Slime](https://ranobedb.org/series/3580) - score 0.60
    - Rating 8.1 (42 votes), 23 volumes (23 in English), completed
    - Readers: 277 reading or finished, 10% stalled or dropped
    - Shared tags: [comedy](https://ranobedb.org/series?tagsInclude=4), [isekai](https://ranobedb.org/series?tagsInclude=73), [adventure](https://ranobedb.org/series?tagsInclude=2), [manga tie-in](https://ranobedb.org/series?tagsInclude=145), [fantasy](https://ranobedb.org/series?tagsInclude=7), [action](https://ranobedb.org/series?tagsInclude=1)
@@ -156,7 +156,7 @@ Best matches with an English volume dated between 2026-07-22 and 2027-02-17.
    - Rating 8.5 (2 votes), 2 volumes (2 in English), ongoing
    - Shared tags: [magic](https://ranobedb.org/series?tagsInclude=78), [adventure](https://ranobedb.org/series?tagsInclude=2), [female protagonist](https://ranobedb.org/series?tagsInclude=54), [manga tie-in](https://ranobedb.org/series?tagsInclude=145), [fantasy](https://ranobedb.org/series?tagsInclude=7)
 
-11. [Trapped in a Dating Sim: Otome Games Are Tough For Us, Too!](https://ranobedb.org/series/14356) - score 0.57
+11. [Trapped in a Dating Sim: Otome Games Are Tough For Us, Too!](https://ranobedb.org/series/14356) - score 0.56
    - Rating 8.5 (2 votes), 6 volumes (6 in English), ongoing
    - Readers: 22 reading or finished, 13% stalled or dropped
    - Shared tags: [reincarnation](https://ranobedb.org/series?tagsInclude=112), [comedy](https://ranobedb.org/series?tagsInclude=4), [isekai](https://ranobedb.org/series?tagsInclude=73), [manga tie-in](https://ranobedb.org/series?tagsInclude=145), [fantasy](https://ranobedb.org/series?tagsInclude=7), [sci-fi](https://ranobedb.org/series?tagsInclude=12)
@@ -200,7 +200,7 @@ Best matches with an English volume dated between 2026-07-22 and 2027-02-17.
    - Shared tags: [op protagonist](https://ranobedb.org/series?tagsInclude=99), [reincarnation](https://ranobedb.org/series?tagsInclude=112), [magic](https://ranobedb.org/series?tagsInclude=78), [gender bender](https://ranobedb.org/series?tagsInclude=62), [adventure](https://ranobedb.org/series?tagsInclude=2), [manga tie-in](https://ranobedb.org/series?tagsInclude=145)
    - Author: [Hayaken](https://ranobedb.org/staff/2263) (you read 1 of their series)
 
-19. [Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs](https://ranobedb.org/series/8107) - score 0.50
+19. [Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs](https://ranobedb.org/series/8107) - score 0.49
    - Rating 7.8 (22 votes), 13 volumes (13 in English), completed
    - Readers: 113 reading or finished, 14% stalled or dropped
    - Shared tags: [reincarnation](https://ranobedb.org/series?tagsInclude=112), [magic](https://ranobedb.org/series?tagsInclude=78), [comedy](https://ranobedb.org/series?tagsInclude=4), [isekai](https://ranobedb.org/series?tagsInclude=73), [harem](https://ranobedb.org/series?tagsInclude=65), [manga tie-in](https://ranobedb.org/series?tagsInclude=145)
@@ -248,10 +248,10 @@ Best matches with an English volume dated between 2026-07-22 and 2027-02-17.
    - Readers: 133 reading or finished, 14% stalled or dropped
    - Shared tags: [magic](https://ranobedb.org/series?tagsInclude=78), [comedy](https://ranobedb.org/series?tagsInclude=4), [adventure](https://ranobedb.org/series?tagsInclude=2), [dungeon](https://ranobedb.org/series?tagsInclude=44), [manga tie-in](https://ranobedb.org/series?tagsInclude=145), [male protagonist](https://ranobedb.org/series?tagsInclude=82)
 
-29. [Overlord](https://ranobedb.org/series/2405) - score 0.44
+29. [Overlord](https://ranobedb.org/series/2405) - score 0.45
    - Rating 8.1 (30 votes), 16 volumes (16 in English), unknown
    - Readers: 135 reading or finished, 17% stalled or dropped
-   - Shared tags: [magic](https://ranobedb.org/series?tagsInclude=78), [comedy](https://ranobedb.org/series?tagsInclude=4), [isekai](https://ranobedb.org/series?tagsInclude=73), [adventure](https://ranobedb.org/series?tagsInclude=2), [video game related](https://ranobedb.org/series?tagsInclude=135), [manga tie-in](https://ranobedb.org/series?tagsInclude=145)
+   - Shared tags: [magic](https://ranobedb.org/series?tagsInclude=78), [comedy](https://ranobedb.org/series?tagsInclude=4), [isekai](https://ranobedb.org/series?tagsInclude=73), [video game related](https://ranobedb.org/series?tagsInclude=135), [adventure](https://ranobedb.org/series?tagsInclude=2), [manga tie-in](https://ranobedb.org/series?tagsInclude=145)
 
 30. ['Cause I'm Freedom!](https://ranobedb.org/series/19659) - score 0.44
    - Rating not rated, 3 volumes (1 in English), ongoing

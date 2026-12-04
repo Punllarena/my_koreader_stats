@@ -1,8 +1,8 @@
-# Backlog: Released, Not Yet Read (through 2026-11-19)
+# Backlog: Released, Not Yet Read (through 2026-12-04)
 
-Volumes newer than what you've read that RanobeDB lists as released on or before 2026-11-19 (English releases). Built from `updates_by_series.md`.
+Volumes newer than what you've read that RanobeDB lists as released on or before 2026-12-04 (English releases). Built from `updates_by_series.md`.
 
-**27 titles, 49 volumes.** Left out: 35 volumes dated after 2026-11-19 and 138 with no release date.
+**23 titles, 44 volumes.** Left out: 32 volumes dated after 2026-12-04 and 138 with no release date.
 
 ## Contents
 
@@ -16,23 +16,19 @@ Volumes newer than what you've read that RanobeDB lists as released on or before
 - [Magical Explorer: Reborn as a Side Character in a Fantasy Dating Sim](#magical-explorer-reborn-as-a-side-character-in-a-fantasy-dating-sim)
 - [The Tiny Witch from the Deep Woods](#the-tiny-witch-from-the-deep-woods)
 - [I'm a Noble on the Brink of Ruin, So I Might as Well Try Mastering Magic](#im-a-noble-on-the-brink-of-ruin-so-i-might-as-well-try-mastering-magic)
-- [To Another World... with Land Mines!](#to-another-world-with-land-mines)
-- [The Tale of a Little Alchemist Blessed by the Spirits](#the-tale-of-a-little-alchemist-blessed-by-the-spirits)
 - [The Hero and the Sage, Reincarnated and Engaged](#the-hero-and-the-sage-reincarnated-and-engaged)
-- [The Angel Next Door Spoils Me Rotten](#the-angel-next-door-spoils-me-rotten)
 - [Fired? But I Maintain All the Software!](#fired-but-i-maintain-all-the-software)
 - [Flung into a New World? Time to Lift the 200-Year Curse!](#flung-into-a-new-world-time-to-lift-the-200-year-curse)
 - [The Invincible Little Lady](#the-invincible-little-lady)
 - [Secrets of the Silent Witch](#secrets-of-the-silent-witch)
 - [The Poison King: Now that I've Gained Ultimate Power, the Bewitching Beauties in My Harem Can't Get Enough of Me](#the-poison-king-now-that-ive-gained-ultimate-power-the-bewitching-beauties-in-my-harem-cant-get-enough-of-me)
 - [How I Became King by Eating Monsters](#how-i-became-king-by-eating-monsters)
-- [Peddler in Another World: I Can Go Back to My World Whenever I Want!](#peddler-in-another-world-i-can-go-back-to-my-world-whenever-i-want)
-- [Witch and Mercenary](#witch-and-mercenary)
-- [The Amazing Village Creator: Slow Living with the Village Building Cheat Skill](#the-amazing-village-creator-slow-living-with-the-village-building-cheat-skill)
 - [Bofuri: I Don't Want to Get Hurt, so I'll Max Out My Defense.](#bofuri-i-dont-want-to-get-hurt-so-ill-max-out-my-defense)
 - [Witches Can't Be Collared](#witches-cant-be-collared)
 - [Fluffy Café in Another World](#fluffy-café-in-another-world)
-- [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](#the-worlds-strongest-witch-im-starting-my-free-life-in-a-world-where-only-i-can-see-the-online-strategy-guide)
+- [Didn't I Say to Make My Abilities Average in the Next Life?!](#didnt-i-say-to-make-my-abilities-average-in-the-next-life)
+- [Isekai Walking](#isekai-walking)
+- [To Another World... with Land Mines!](#to-another-world-with-land-mines)
 
 ## [Meals Made to Order: How to Domesticate Your Dragon with Delicacies!](https://ranobedb.org/series/14271)
 
@@ -94,22 +90,9 @@ Volumes newer than what you've read that RanobeDB lists as released on or before
 - Volume 10 - 2026-06-29
 - Volume 11 - 2026-09-08
 
-## [To Another World... with Land Mines!](https://ranobedb.org/series/9208)
-
-- Volume 13 - 2026-06-22
-
-## [The Tale of a Little Alchemist Blessed by the Spirits](https://ranobedb.org/series/11893)
-
-- Vol. 3 - 2026-07-16
-- Vol. 4 - 2026-10-29
-
 ## [The Hero and the Sage, Reincarnated and Engaged](https://ranobedb.org/series/13447)
 
 - Volume 7 - 2026-07-20
-
-## [The Angel Next Door Spoils Me Rotten](https://ranobedb.org/series/9601)
-
-- Vol. 10 - 2026-08-11
 
 ## [Fired? But I Maintain All the Software!](https://ranobedb.org/series/12127)
 
@@ -136,18 +119,6 @@ Volumes newer than what you've read that RanobeDB lists as released on or before
 
 - Vol.6 - 2026-09-30
 
-## [Peddler in Another World: I Can Go Back to My World Whenever I Want!](https://ranobedb.org/series/10782)
-
-- Volume 13 - 2026-10-07
-
-## [Witch and Mercenary](https://ranobedb.org/series/14951)
-
-- Vol. 7 - 2026-10-08
-
-## [The Amazing Village Creator: Slow Living with the Village Building Cheat Skill](https://ranobedb.org/series/11782)
-
-- Volume 5 - 2026-10-12
-
 ## [Bofuri: I Don't Want to Get Hurt, so I'll Max Out My Defense.](https://ranobedb.org/series/7247)
 
 - Vol. 18 - 2026-10-13
@@ -160,6 +131,14 @@ Volumes newer than what you've read that RanobeDB lists as released on or before
 
 - Vol. 2 - 2026-10-15
 
-## [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](https://ranobedb.org/series/14258)
+## [Didn't I Say to Make My Abilities Average in the Next Life?!](https://ranobedb.org/series/5611)
 
-- The World's Strongest Witch, Vol. 3: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide - 2026-11-10
+- Vol. 21 - 2026-11-24
+
+## [Isekai Walking](https://ranobedb.org/series/13370)
+
+- Volume 8 - Fall of the Kingdom of Elesia Arc - 2026-11-30
+
+## [To Another World... with Land Mines!](https://ranobedb.org/series/9208)
+
+- Volume 14 - 2026-12-01

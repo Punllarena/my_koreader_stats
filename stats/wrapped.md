@@ -1,4 +1,4 @@
-# Reading Wrapped (2026-11-17)
+# Reading Wrapped (2026-12-04)
 
 A recap per year and per quarter. The blockquote under each one is the caption.
 
@@ -9,11 +9,11 @@ A recap per year and per quarter. The blockquote under each one is the caption.
 
 ## 2026 (in progress)
 
-- 📚 **200 books** · 50,136 pages · **394h 52m** (+36% on the period before)
-- 🏆 Most time with **To Another World... with Land Mines** — 36h 14m across 12 volumes
-- 🔥 Longest streak **93 days** · read on 318 days
+- 📚 **208 books** · 52,728 pages · **412h 24m** (+42% on the period before)
+- 🏆 Most time with **To Another World... with Land Mines** — 39h 53m across 13 volumes
+- 🔥 Longest streak **104 days** · read on 335 days
 - 🥇 Biggest day **2026-10-03** — 8h 50m
-- 🕐 Peak reading hour **06:00**
+- 🕐 Peak reading hour **22:00**
 
 ### Top 5
 
@@ -23,25 +23,25 @@ A recap per year and per quarter. The blockquote under each one is the caption.
 4. The Diary of a Middle-Aged Sage’s Carefree Life in Another World: Volume 3 — 3h 49m
 5. The Diary of a Middle-Aged Sage’s Carefree Life in Another World: Volume 1 — 3h 44m
 
-> 2026 wrapped: 200 books, 394 hours, 50,136 pages. Most time with To Another World... with Land Mines. Longest streak 93 days. 📚
+> 2026 wrapped: 208 books, 412 hours, 52,728 pages. Most time with To Another World... with Land Mines. Longest streak 104 days. 📚
 
 ### 2026 Q4 (in progress)
 
-- 📚 **24 books** · 8,396 pages · **58h 53m** (-52% on the period before)
+- 📚 **33 books** · 10,988 pages · **76h 25m** (-37% on the period before)
 - 🏆 Most time with **The Diary of a Middle-Aged Sage’s Carefree Life in Another World** — 30h 15m across 10 volumes
-- 🔥 Longest streak **48 days** · read on 48 days
+- 🔥 Longest streak **65 days** · read on 65 days
 - 🥇 Biggest day **2026-10-03** — 8h 50m
 - 🕐 Peak reading hour **06:00**
 
 #### Top 5
 
 1. The Diary of a Middle-Aged Sage’s Carefree Life in Another World: Volume 3 — 3h 49m
-2. The Diary of a Middle-Aged Sage’s Carefree Life in Another World: Volume 4 — 3h 29m
-3. The Diary of a Middle-Aged Sage’s Carefree Life in Another World: Volume 9 — 3h 20m
-4. The Diary of a Middle-Aged Sage’s Carefree Life in Another World: Volume 10 — 3h 14m
-5. The Diary of a Middle-Aged Sage’s Carefree Life in Another World: Volume 5 — 3h 6m
+2. To Another World... with Land Mines! Volume 13 — 3h 38m
+3. The Diary of a Middle-Aged Sage’s Carefree Life in Another World: Volume 4 — 3h 29m
+4. The Diary of a Middle-Aged Sage’s Carefree Life in Another World: Volume 9 — 3h 20m
+5. The Diary of a Middle-Aged Sage’s Carefree Life in Another World: Volume 10 — 3h 14m
 
-> 2026 Q4 wrapped: 24 books, 58 hours, 8,396 pages. Most time with The Diary of a Middle-Aged Sage’s Carefree Life in Another World. Longest streak 48 days. 📚
+> 2026 Q4 wrapped: 33 books, 76 hours, 10,988 pages. Most time with The Diary of a Middle-Aged Sage’s Carefree Life in Another World. Longest streak 65 days. 📚
 
 ### 2026 Q3
 

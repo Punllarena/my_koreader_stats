@@ -48,7 +48,7 @@ Survival in Another World with My Mistress:
     - 2026-05-30
   10:
     - 2026-11-16
-    - 2026-11-17
+    - 2026-11-18
 I Shall Survive Using Potions:
   10:
     - 2025-04-19
@@ -115,6 +115,9 @@ The Angel Next Door Spoils Me Rotten:
   9:
     - 2026-01-24
     - 2026-01-27
+  10:
+    - 2026-11-25
+    - 2026-11-29
 Meals Made to Order: How to Domesticate Your Dragon with Delicacies:
   - 2025-05-01
   - 2025-05-02
@@ -159,6 +162,9 @@ Witch and Mercenary:
   6:
     - 2026-04-08
     - 2026-06-25
+  7:
+    - 2026-11-18
+    - 2026-11-19
 Dragon Daddy Diaries: A Girl Grows to Greatness:
   1:
     - 2025-05-05
@@ -480,7 +486,10 @@ The World’s Strongest Witch:
     - 2025-09-11
   2:
     - 2026-05-19
-    - 2026-05-20
+    - 2026-11-29
+  3:
+    - 2026-11-30
+    - 2026-11-30
 The Tiny Witch from the Deep Woods:
   1:
     - 2025-09-16
@@ -670,6 +679,9 @@ The Amazing Village Creator: Slow Living with the Village Building Cheat Skill:
   4:
     - 2026-08-06
     - 2026-08-07
+  5:
+    - 2026-11-20
+    - 2026-11-21
 The Hero and the Sage, Reincarnated and Engaged:
   1:
     - 2025-12-31
@@ -726,6 +738,9 @@ Peddler in Another World: I Can Go Back to My World Whenever I Want:
   12:
     - 2026-05-20
     - 2026-05-21
+  13:
+    - 2026-11-19
+    - 2026-11-20
 Making Magic: The Sweet Life of a Witch Who Knows an Infinite MP Loophole:
   9:
     - 2026-01-28
@@ -809,6 +824,9 @@ To Another World... with Land Mines:
   12:
     - 2026-03-27
     - 2026-03-29
+  13:
+    - 2026-11-21
+    - 2026-11-25
 The Tale of a Little Alchemist Blessed by the Spirits:
   1:
     - 2026-04-01
@@ -816,6 +834,12 @@ The Tale of a Little Alchemist Blessed by the Spirits:
   2:
     - 2026-04-03
     - 2026-04-07
+  3:
+    - 2026-11-30
+    - 2026-12-03
+  4:
+    - 2026-12-03
+    - 2026-12-04
 A Late-Start Tamer’s Laid-Back Life:
   1:
     - 2026-04-11

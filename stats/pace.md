@@ -1,4 +1,4 @@
-# Reading Pace (2026-11-17)
+# Reading Pace (2026-12-04)
 
 Books under 30 minutes or 50 pages read are left out of the per-book sections.
 
@@ -10,14 +10,14 @@ Books under 30 minutes or 50 pages read are left out of the per-book sections.
 
 ## Reading Speed
 
-115 pages/hour across 341 books (78,558 pages, 683h 36m).
+115 pages/hour across 349 books (80,965 pages, 701h 8m).
 
 ### By year
 
 | Year | Pages/hour | Pages | Read time |
 | --- | --- | --- | --- |
 | 2025 | 99 | 28,735 | 289h 30m |
-| 2026 | 127 | 50,136 | 394h 52m |
+| 2026 | 128 | 52,728 | 412h 24m |
 
 ### Fastest
 
@@ -28,6 +28,8 @@ Books under 30 minutes or 50 pages read are left out of the per-book sections.
 | Fluffy Cafe in Another World Vol. 1 | 215 | 313 | 1h 27m |
 | The Tale of a Little Alchemist Blessed by the Spirits Vol. 1 | 210 | 264 | 1h 15m |
 | Easygoing Territory Defense by the Optimistic Lord: Production Magic Turns a Nameless Village into the Strongest Fortified City Vol. 8 | 208 | 328 | 1h 34m |
+| The Tale of a Little Alchemist Blessed by the Spirits Vol. 3 | 201 | 362 | 1h 48m |
+| The World’s Strongest Witch, Vol. 3 | 197 | 249 | 1h 15m |
 | The Amazing Village Creator: Slow Living with the Village Building Cheat Skill: Volume 4 | 196 | 204 | 1h 2m |
 | I’m the Evil Lord of an Intergalactic Empire! Vol. 11 | 192 | 429 | 2h 13m |
 | The Accursed Chef and His Pair of Furry Foodies Volume 2 | 190 | 251 | 1h 19m |
@@ -35,9 +37,7 @@ Books under 30 minutes or 50 pages read are left out of the per-book sections.
 | Magical Explorer, Vol. 6 (light novel) (Magical Explorer (light novel)) | 187 | 255 | 1h 21m |
 | Reborn to Master the Blade: From Hero-King to Extraordinary Squire ♀ Volume 1 | 186 | 233 | 1h 15m |
 | The Accursed Chef and His Pair of Furry Foodies Volume 3 | 182 | 252 | 1h 22m |
-| She Professed Herself Pupil of the Wise Man Vol. 17 | 179 | 534 | 2h 58m |
-| The Devil Princess Vol. 2 | 178 | 257 | 1h 26m |
-| Before the Tutorial Starts: A Few Things I Can Do to Keep the Bosses Alive, Vol. 1 | 176 | 211 | 1h 12m |
+| The Amazing Village Creator: Slow Living with the Village Building Cheat Skill: Volume 5 | 182 | 196 | 1h 4m |
 
 ### Slowest
 
@@ -130,6 +130,7 @@ How long a book took start to finish, against the time actually spent in it.
 | Title | First read | Last read | Days | Days read | Read time |
 | --- | --- | --- | --- | --- | --- |
 | Secrets of the Silent Witch, Vol. 7 | 2025-12-19 | 2026-08-10 | 235 | 6 | 1h 53m |
+| The World’s Strongest Witch, Vol. 2 | 2026-05-19 | 2026-11-29 | 195 | 3 | 2h 27m |
 | Nia Liston: The Merciless Maiden Volume 8 | 2025-12-26 | 2026-06-16 | 173 | 4 | 2h 37m |
 | She Professed Herself Pupil of the Wise Man Vol. 15 | 2025-12-22 | 2026-05-23 | 153 | 5 | 2h 44m |
 | Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! Vol. 14 | 2025-12-21 | 2026-05-22 | 153 | 2 | 3h 22m |
@@ -143,5 +144,4 @@ How long a book took start to finish, against the time actually spent in it.
 | Let This Grieving Soul Retire! Volume 10 | 2026-10-30 | 2026-11-05 | 7 | 7 | 2h 57m |
 | From Villainess to Healer: Volume 7 | 2026-10-15 | 2026-10-20 | 6 | 6 | 1h 27m |
 | So I’m a Spider, So What?, Vol. 15 | 2025-06-02 | 2025-06-07 | 6 | 3 | 1h 39m |
-| Now I’m a Demon Lord! Happily Ever After with Monster Girls in My Dungeon: Volume 17 | 2026-11-11 | 2026-11-16 | 6 | 6 | 1h 48m |
 

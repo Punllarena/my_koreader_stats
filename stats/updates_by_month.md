@@ -1,4 +1,4 @@
-# Volume Updates by Release Month (2026-11-17)
+# Volume Updates by Release Month (2026-12-04)
 
 Volumes newer than what you've read, per RanobeDB (en releases).
 
@@ -84,20 +84,17 @@ Volumes newer than what you've read, per RanobeDB (en releases).
 ## June 2026
 
 - [Kusunoki's Garden of Gods](https://ranobedb.org/series/12813) - Vol. 4 - 2026-06-09
-- [To Another World... with Land Mines!](https://ranobedb.org/series/9208) - Volume 13 - 2026-06-22
 - [Long Story Short, I'm Living in the Mountains](https://ranobedb.org/series/14268) - Volume 6 - 2026-06-23
 - [The Tiny Witch from the Deep Woods](https://ranobedb.org/series/15046) - Volume 4 - 2026-06-26
 - [I'm a Noble on the Brink of Ruin, So I Might as Well Try Mastering Magic](https://ranobedb.org/series/10694) - Volume 10 - 2026-06-29
 
 ## July 2026
 
-- [The Tale of a Little Alchemist Blessed by the Spirits](https://ranobedb.org/series/11893) - Vol. 3 - 2026-07-16
 - [The Hero and the Sage, Reincarnated and Engaged](https://ranobedb.org/series/13447) - Volume 7 - 2026-07-20
 
 ## August 2026
 
 - [Chillin' in Another World with Level 2 Super Cheat Powers](https://ranobedb.org/series/6363) - Volume 20 - 2026-08-04
-- [The Angel Next Door Spoils Me Rotten](https://ranobedb.org/series/9601) - Vol. 10 - 2026-08-11
 - [Fired? But I Maintain All the Software!](https://ranobedb.org/series/12127) - Volume 2 - 2026-08-12
 - [The Fearsome Witch Teaches in Another World](https://ranobedb.org/series/12606) - Volume 4 - I'll Save You from Being a Shut-in - 2026-08-14
 - [Loner Life in Another World](https://ranobedb.org/series/7643) - Vol. 15: Awaken, Little Demon Girl! - 2026-08-20
@@ -115,13 +112,9 @@ Volumes newer than what you've read, per RanobeDB (en releases).
 
 ## October 2026
 
-- [Peddler in Another World: I Can Go Back to My World Whenever I Want!](https://ranobedb.org/series/10782) - Volume 13 - 2026-10-07
-- [Witch and Mercenary](https://ranobedb.org/series/14951) - Vol. 7 - 2026-10-08
-- [The Amazing Village Creator: Slow Living with the Village Building Cheat Skill](https://ranobedb.org/series/11782) - Volume 5 - 2026-10-12
 - [Bofuri: I Don't Want to Get Hurt, so I'll Max Out My Defense.](https://ranobedb.org/series/7247) - Vol. 18 - 2026-10-13
 - [Witches Can't Be Collared](https://ranobedb.org/series/16146) - Vol. 3 - 2026-10-13
 - [Fluffy Café in Another World](https://ranobedb.org/series/11019) - Vol. 2 - 2026-10-15
-- [The Tale of a Little Alchemist Blessed by the Spirits](https://ranobedb.org/series/11893) - Vol. 4 - 2026-10-29
 - [The Fearsome Witch Teaches in Another World](https://ranobedb.org/series/12606) - Volume 5 - I’ll Show You That All Races Are Equal - 2026-10-30
 
 ## November 2026
@@ -129,7 +122,6 @@ Volumes newer than what you've read, per RanobeDB (en releases).
 - [Fired? But I Maintain All the Software!](https://ranobedb.org/series/12127) - Volume 3 - 2026-11-06
 - [Kusunoki's Garden of Gods](https://ranobedb.org/series/12813) - Vol. 5 - 2026-11-10
 - [Magical Explorer: Reborn as a Side Character in a Fantasy Dating Sim](https://ranobedb.org/series/10289) - Magical Explorer, Vol. 12 - 2026-11-10
-- [The World's Strongest Witch: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide](https://ranobedb.org/series/14258) - The World's Strongest Witch, Vol. 3: I'm Starting My Free Life in a World Where Only I Can See the Online Strategy Guide - 2026-11-10
 - [Didn't I Say to Make My Abilities Average in the Next Life?!](https://ranobedb.org/series/5611) - Vol. 21 - 2026-11-24
 - [Isekai Walking](https://ranobedb.org/series/13370) - Volume 8 - Fall of the Kingdom of Elesia Arc - 2026-11-30
 
